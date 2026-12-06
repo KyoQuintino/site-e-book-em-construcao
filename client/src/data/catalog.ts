@@ -300,12 +300,12 @@ const productCatalog: Product[] = [
     },
   },
   {
-    id: "capa-forcas-para-recomecar", title: "Forças para Recomeçar", eyebrow: "Novo no catálogo", category: "Biblioteca digital",
-    description: "E-book digital: Forças para Recomeçar. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "R$ 29,90", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "coral", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/forcas-para-recomecar.jpg", checkout: { hotmart: "", kiwify: "" },
+    id: "capa-forcas-para-recomecar", title: "Força para Recomeçar", eyebrow: "Novo no catálogo", category: "Biblioteca digital",
+    description: "E-book digital: Força para Recomeçar. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "R$ 29,90", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "coral", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/forcas-para-recomecar.jpg", checkout: { hotmart: "", kiwify: "" },
     translations: {
-      pt: { title: "Forças para Recomeçar", description: "E-book digital: Forças para Recomeçar. Consulte os detalhes do conteúdo e as informações de compra.", category: "Biblioteca digital" },
-      en: { title: "Forças para Recomeçar", description: "Digital e-book: Forças para Recomeçar. See the title details and purchase information.", category: "Digital library" },
-      es: { title: "Forças para Recomeçar", description: "E-book digital: Forças para Recomeçar. Consulta los detalles del título y la información de compra.", category: "Biblioteca digital" },
+      pt: { title: "Força para Recomeçar", description: "E-book digital: Força para Recomeçar. Consulte os detalhes do conteúdo e as informações de compra.", category: "Biblioteca digital" },
+      en: { title: "Força para Recomeçar", description: "Digital e-book: Força para Recomeçar. See the title details and purchase information.", category: "Digital library" },
+      es: { title: "Força para Recomeçar", description: "E-book digital: Força para Recomeçar. Consulta los detalles del título y la información de compra.", category: "Biblioteca digital" },
     },
   },
   {
@@ -458,6 +458,26 @@ const productCatalog: Product[] = [
       es: { title: "Detox Perfeito", description: "E-book digital: Detox Perfeito. Consulta los detalles del título y la información de compra.", category: "Biblioteca digital" },
     },
   },
+
+  {
+    id: "capa-foco", title: "Foco", eyebrow: "Novo no catálogo", category: "Biblioteca digital",
+    description: "E-book digital: Foco. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "R$ 29,90", compareAt: "", access: "Acesso pelo checkout Hotmart", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Conheça a proposta do e-book", "Acesse a compra pela Hotmart"], coverTone: "coral", checkout: { hotmart: "https://go.hotmart.com/I108506225I", kiwify: "" },
+    translations: {
+      pt: { title: "Foco", description: "E-book digital: Foco. Consulte os detalhes do conteúdo e as informações de compra.", category: "Biblioteca digital" },
+      en: { title: "Foco", description: "Digital e-book: Foco. See the title details and purchase information.", category: "Digital library" },
+      es: { title: "Foco", description: "E-book digital: Foco. Consulta los detalles del título y la información de compra.", category: "Biblioteca digital" },
+    },
+  },
+  {
+    id: "capa-graca-pura", title: "Graça Pura", eyebrow: "Novo no catálogo", category: "Biblioteca digital",
+    description: "E-book digital: Graça Pura. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "R$ 29,90", compareAt: "", access: "Acesso pelo checkout Hotmart", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Conheça a proposta do e-book", "Acesse a compra pela Hotmart"], coverTone: "lavender", checkout: { hotmart: "https://go.hotmart.com/X107766876V", kiwify: "" },
+    translations: {
+      pt: { title: "Graça Pura", description: "E-book digital: Graça Pura. Consulte os detalhes do conteúdo e as informações de compra.", category: "Biblioteca digital" },
+      en: { title: "Pure Grace", description: "Digital e-book: Graça Pura. See the title details and purchase information.", category: "Digital library" },
+      es: { title: "Graça Pura", description: "E-book digital: Graça Pura. Consulta los detalles del título y la información de compra.", category: "Biblioteca digital" },
+    },
+  },
+
 ];
 
 // Ordena o catálogo pelo título em português, sem alterar capas, descrições ou checkouts.
