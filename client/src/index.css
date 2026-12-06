@@ -639,3 +639,27 @@ h1 em, h2 em { font-style: normal; color: var(--coral); }
   .offer-panel__content { padding: 30px 19px; }
   .offer-panel__content h2 { font-size: 2.55rem; }
 }
+
+/* Quintino IA — atendimento flutuante */
+.quintino-chat-launcher { position: fixed; z-index: 80; right: 22px; bottom: 22px; min-height: 56px; padding: 0 19px; display: inline-flex; align-items: center; justify-content: center; gap: 10px; border-radius: 999px; background: var(--coral); color: #fff; box-shadow: 0 12px 32px rgba(18,38,58,.24); font: 700 13px 'Space Grotesk', sans-serif; cursor: pointer; }
+.quintino-chat-launcher:hover { background: var(--coral-dark); transform: translateY(-2px); }
+.quintino-chat { position: fixed; z-index: 80; right: 22px; bottom: 91px; width: min(380px, calc(100vw - 28px)); height: min(560px, calc(100dvh - 125px)); display: flex; flex-direction: column; overflow: hidden; border: 1px solid var(--line); border-radius: 18px; background: var(--paper); box-shadow: 0 20px 60px rgba(18,38,58,.24); }
+.quintino-chat__header { min-height: 70px; padding: 13px 15px; display: flex; align-items: center; gap: 11px; background: var(--navy); color: var(--cream); }
+.quintino-chat__avatar { width: 38px; height: 38px; display: grid; place-items: center; border-radius: 50%; background: var(--lime); color: #12263a; }
+.quintino-chat__header strong, .quintino-chat__header small { display: block; }
+.quintino-chat__header strong { font: 700 14px 'Space Grotesk', sans-serif; }
+.quintino-chat__header small { margin-top: 3px; opacity: .75; font-size: 10px; }
+.quintino-chat__header button { margin-left: auto; display: grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; background: transparent; color: inherit; cursor: pointer; }
+.quintino-chat__messages { flex: 1; display: flex; flex-direction: column; gap: 12px; overflow-y: auto; padding: 16px 13px; background: var(--cream); }
+.quintino-chat__message { max-width: 88%; padding: 11px 13px; border-radius: 13px; white-space: pre-wrap; overflow-wrap: anywhere; font-size: 12px; line-height: 1.55; }
+.quintino-chat__message--assistant { align-self: flex-start; background: var(--paper); border: 1px solid var(--line); color: var(--ink); border-bottom-left-radius: 4px; }
+.quintino-chat__message--user { align-self: flex-end; background: var(--navy); color: var(--cream); border-bottom-right-radius: 4px; }
+.quintino-chat__typing { display: flex; align-items: center; gap: 7px; color: var(--muted); font-size: 11px; }
+.quintino-chat__spinner { animation: quintino-spin 1s linear infinite; }
+@keyframes quintino-spin { to { transform: rotate(360deg); } }
+.quintino-chat__form { display: flex; gap: 8px; padding: 12px; border-top: 1px solid var(--line); background: var(--paper); }
+.quintino-chat__form input { flex: 1; min-width: 0; height: 44px; padding: 0 12px; border: 1px solid var(--line); border-radius: 9px; background: var(--cream); color: var(--ink); font-size: 13px; }
+.quintino-chat__form button { width: 44px; height: 44px; display: grid; place-items: center; border-radius: 9px; background: var(--coral); color: white; cursor: pointer; }
+.quintino-chat__form button:disabled { opacity: .45; cursor: not-allowed; }
+.quintino-chat__disclaimer { padding: 0 12px 10px; background: var(--paper); color: var(--muted); font-size: 9px; text-align: center; }
+@media (max-width: 520px) { .quintino-chat-launcher { right: 14px; bottom: 14px; min-height: 52px; } .quintino-chat { right: 14px; bottom: 77px; height: min(560px, calc(100dvh - 100px)); } }
