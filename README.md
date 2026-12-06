@@ -1,4 +1,12 @@
-# DigitalQuintino
+# site E-book em construção
+
+Projeto público do DigitalQuintino: uma vitrine editorial multilíngue para e-books, com catálogo, área do cliente, biblioteca e dashboard administrativo.
+
+## Assets visuais
+
+As imagens do catálogo estão disponíveis em [`assets/catalog/`](assets/catalog/). A aplicação publicada mantém as referências do armazenamento gerenciado do Manus para preservar o funcionamento do deploy atual; a cópia local permite consultar e versionar o material visual junto com o código.
+
+## Desenvolvimento
 
 React / Express / tRPC / Drizzle starter, adapted from the Sandbox web-db-user template.
 
