@@ -578,3 +578,64 @@ h1 em, h2 em { font-style: normal; color: var(--coral); }
   .theme-toggle { min-width: 38px; min-height: 38px; padding: 0 8px; gap: 4px; }
   .theme-toggle__label { font-size: 9px; }
 }
+
+
+/* Ajustes de usabilidade mobile: cards fluidos, toque confortável e sem overflow */
+@media (max-width: 720px) {
+  html, body { overflow-x: hidden; }
+  .container, .promo-banner__inner { width: min(100% - 28px, 600px); }
+  .header-row { gap: 8px; }
+  .brand-mark { gap: 7px; }
+  .brand-mark__name { font-size: 15px; }
+  .header-actions { gap: 7px; }
+  .theme-toggle { min-width: 38px; width: 38px; padding: 0; }
+  .theme-toggle__label { display: none; }
+  .language-picker { min-height: 38px; padding: 0 6px; }
+  .menu-button { min-width: 40px; min-height: 40px; }
+  .hero-actions .button { flex: 1 1 100%; min-height: 48px; }
+  .hero-visual { min-height: 340px; }
+  .hero-cover-stack { transform: scale(.72); }
+  .section { padding: 58px 0; }
+  .product-grid, .catalog-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+  .product-card, .catalog-grid .product-card { display: flex; flex-direction: column; min-width: 0; padding: 8px; gap: 8px; }
+  .product-card__cover-link, .product-card .cover-art,
+  .catalog-grid .product-card .cover-art { display: block; width: 100%; max-width: none; padding: 7px; }
+  .product-card .cover-art h3 { font-size: clamp(12px, 3.4vw, 17px); line-height: 1; }
+  .product-card__body, .catalog-grid .product-card__body { min-width: 0; min-height: 0; padding: 2px 0; }
+  .product-card .eyebrow { font-size: 7px; letter-spacing: .04em; }
+  .product-card .featured-pill { font-size: 7px; }
+  .product-card h3, .catalog-grid .product-card h3 { font-size: clamp(12px, 3.5vw, 16px); line-height: 1.12; overflow-wrap: anywhere; margin: 6px 0; }
+  .product-card p { font-size: 10px; line-height: 1.4; }
+  .product-card__benefits { display: none; }
+  .product-card__meta { align-items: flex-start; flex-direction: column; gap: 3px; padding-top: 8px; }
+  .product-card__meta strong { font-size: 12px; }
+  .product-card__meta span { font-size: 8px; }
+  .product-card__actions { display: flex; flex-direction: column; align-items: stretch; gap: 6px; margin-top: 8px; }
+  .card-action, .card-buy { justify-content: center; min-height: 40px; padding: 5px 3px; font-size: 9px; text-align: center; }
+  .catalog-toolbar { gap: 10px; }
+  .search-field { min-width: 0; min-height: 46px; }
+  .category-filters { width: 100%; }
+  .category-filters button { min-height: 40px; }
+  .button, .text-link, .account-link, .menu-button { touch-action: manipulation; }
+  .contact-form input, .contact-form select, .contact-form textarea { min-height: 46px; font-size: 16px; }
+  .footer-grid { gap: 28px 14px; }
+  .footer-grid a { min-height: 32px; display: inline-flex; align-items: center; }
+}
+@media (max-width: 420px) {
+  .product-grid, .catalog-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  .product-card, .catalog-grid .product-card { padding: 10px; gap: 9px; }
+  .product-card .eyebrow { font-size: 8px; }
+  .product-card h3, .catalog-grid .product-card h3 { font-size: 15px; }
+  .product-card p { font-size: 11px; }
+  .product-card__meta strong { font-size: 13px; }
+  .card-action, .card-buy { min-height: 42px; font-size: 10px; }
+  .announcement { padding: 0 10px; text-align: center; font-size: 8px; }
+  .announcement__line { display: none; }
+  .promo-banner__inner { min-height: 48px; flex-wrap: wrap; justify-content: center; padding: 7px 0; text-align: center; }
+  .promo-banner strong { font-size: 10px; }
+  .hero-copy h1 { font-size: clamp(2.65rem, 13vw, 3.4rem); }
+  .hero-visual { min-height: 310px; }
+  .catalog-intro h1, .about-hero h1, .contact-copy h1, .legal-wrap h1 { font-size: clamp(2.6rem, 12vw, 3.2rem); }
+  .offer-panel__content { padding: 30px 19px; }
+  .offer-panel__content h2 { font-size: 2.55rem; }
+}
