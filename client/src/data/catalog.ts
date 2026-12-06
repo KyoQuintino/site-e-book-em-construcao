@@ -147,12 +147,12 @@ export const products: Product[] = [
     },
   },
   {
-    id: "capa-40-dias", title: "40 Dias", eyebrow: "Novo no catálogo", category: "Biblioteca digital",
-    description: "E-book digital: 40 Dias. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "Preço a definir", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "lavender", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/40-dias.jpg", checkout: { hotmart: "", kiwify: "" },
+    id: "capa-40-dias", title: "40 Dias com Deus", eyebrow: "Novo no catálogo", category: "Biblioteca digital",
+    description: "E-book digital: 40 Dias com Deus. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "Confira no checkout", compareAt: "", access: "Acesso imediato", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Confira a apresentação do e-book", "Acesse o conteúdo pelo checkout Hotmart"], coverTone: "lavender", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/40-dias.jpg", checkout: { hotmart: "https://go.hotmart.com/T107963872D", kiwify: "" },
     translations: {
-      pt: { title: "40 Dias", description: "E-book digital: 40 Dias. Consulte os detalhes do conteúdo e as informações de compra.", category: "Biblioteca digital" },
-      en: { title: "40 Dias", description: "Digital e-book: 40 Dias. See the title details and purchase information.", category: "Digital library" },
-      es: { title: "40 Dias", description: "E-book digital: 40 Dias. Consulta los detalles del título y la información de compra.", category: "Biblioteca digital" },
+      pt: { title: "40 Dias com Deus", description: "E-book digital: 40 Dias com Deus. Consulte os detalhes do conteúdo e as informações de compra.", category: "Biblioteca digital" },
+      en: { title: "40 Dias com Deus", description: "Digital e-book: 40 Dias. See the title details and purchase information.", category: "Digital library" },
+      es: { title: "40 Dias com Deus", description: "E-book digital: 40 Dias com Deus. Consulta los detalles del título y la información de compra.", category: "Biblioteca digital" },
     },
   },
   {
@@ -174,21 +174,21 @@ export const products: Product[] = [
     },
   },
   {
-    id: "capa-a-arte-da-guerra-nicolau", title: "A Arte da Guerra — Nicolau", eyebrow: "Novo no catálogo", category: "Biblioteca digital",
-    description: "E-book digital: A Arte da Guerra — Nicolau. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "Preço a definir", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "lavender", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/A-arte-da-guerra-Nicolau.jpg", checkout: { hotmart: "", kiwify: "" },
+    id: "capa-a-arte-da-guerra-nicolau", title: "A Arte da Guerra - Nicolas", eyebrow: "Novo no catálogo", category: "Biblioteca digital",
+    description: "E-book digital: A Arte da Guerra - Nicolas. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "Confira no checkout", compareAt: "", access: "Acesso imediato", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Confira a apresentação do e-book", "Acesse o conteúdo pelo checkout Hotmart"], coverTone: "lavender", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/A-arte-da-guerra-Nicolau.jpg", checkout: { hotmart: "https://go.hotmart.com/L108440812A", kiwify: "" },
     translations: {
-      pt: { title: "A Arte da Guerra — Nicolau", description: "E-book digital: A Arte da Guerra — Nicolau. Consulte os detalhes do conteúdo e as informações de compra.", category: "Biblioteca digital" },
-      en: { title: "A Arte da Guerra — Nicolau", description: "Digital e-book: A Arte da Guerra — Nicolau. See the title details and purchase information.", category: "Digital library" },
-      es: { title: "A Arte da Guerra — Nicolau", description: "E-book digital: A Arte da Guerra — Nicolau. Consulta los detalles del título y la información de compra.", category: "Biblioteca digital" },
+      pt: { title: "A Arte da Guerra - Nicolas", description: "E-book digital: A Arte da Guerra - Nicolas. Consulte os detalhes do conteúdo e as informações de compra.", category: "Biblioteca digital" },
+      en: { title: "A Arte da Guerra - Nicolas", description: "Digital e-book: A Arte da Guerra - Nicolas. See the title details and purchase information.", category: "Digital library" },
+      es: { title: "A Arte da Guerra - Nicolas", description: "E-book digital: A Arte da Guerra - Nicolas. Consulta los detalles del título y la información de compra.", category: "Biblioteca digital" },
     },
   },
   {
-    id: "capa-a-arte-da-guerra-sun-tzu", title: "A Arte da Guerra — Sun Tzu", eyebrow: "Novo no catálogo", category: "Biblioteca digital",
-    description: "E-book digital: A Arte da Guerra — Sun Tzu. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "Preço a definir", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "lime", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/A-arte-da-guerra-sun-tzu.jpg", checkout: { hotmart: "", kiwify: "" },
+    id: "capa-a-arte-da-guerra-sun-tzu", title: "A Arte da Guerra", eyebrow: "Novo no catálogo", category: "Biblioteca digital",
+    description: "E-book digital: A Arte da Guerra. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "Confira no checkout", compareAt: "", access: "Acesso imediato", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Confira a apresentação do e-book", "Acesse o conteúdo pelo checkout Hotmart"], coverTone: "lime", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/A-arte-da-guerra-sun-tzu.jpg", checkout: { hotmart: "https://go.hotmart.com/G108487499O", kiwify: "" },
     translations: {
-      pt: { title: "A Arte da Guerra — Sun Tzu", description: "E-book digital: A Arte da Guerra — Sun Tzu. Consulte os detalhes do conteúdo e as informações de compra.", category: "Biblioteca digital" },
-      en: { title: "A Arte da Guerra — Sun Tzu", description: "Digital e-book: A Arte da Guerra — Sun Tzu. See the title details and purchase information.", category: "Digital library" },
-      es: { title: "A Arte da Guerra — Sun Tzu", description: "E-book digital: A Arte da Guerra — Sun Tzu. Consulta los detalles del título y la información de compra.", category: "Biblioteca digital" },
+      pt: { title: "A Arte da Guerra", description: "E-book digital: A Arte da Guerra. Consulte os detalhes do conteúdo e as informações de compra.", category: "Biblioteca digital" },
+      en: { title: "A Arte da Guerra", description: "Digital e-book: A Arte da Guerra. See the title details and purchase information.", category: "Digital library" },
+      es: { title: "A Arte da Guerra", description: "E-book digital: A Arte da Guerra. Consulta los detalles del título y la información de compra.", category: "Biblioteca digital" },
     },
   },
   {
