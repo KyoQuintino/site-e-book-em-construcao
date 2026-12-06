@@ -27,7 +27,7 @@ export function SiteHeader({ locale, onLocaleChange }: { locale: Locale; onLocal
       <div className="announcement"><span className="announcement__dot" /> {locale === "pt" ? "Acesso imediato em todos os e-books" : locale === "en" ? "Instant access to every e-book" : "Acceso inmediato a todos los e-books"}<span className="announcement__line" /></div>
       <div className="container header-row">
         <BrandMark />
-        <nav className={`main-nav ${open ? "is-open" : ""}`} aria-label="Navegação principal">
+        <nav id="main-navigation" className={`main-nav ${open ? "is-open" : ""}`} aria-label="Navegação principal">
           {links.map((link) => <Link key={link.href} href={link.href} className={location === link.href ? "is-active" : ""} onClick={() => setOpen(false)}>{link.label}</Link>)}
         </nav>
         <div className="header-actions">

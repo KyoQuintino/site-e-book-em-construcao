@@ -24,4 +24,7 @@
 
 ## Qualidade e entrega
 - [x] Diagnósticos TypeScript, build, servidor de desenvolvimento e rotas principais foram verificados; `/api/health`, `/manus-routes.json` e `/manifest.webmanifest` respondem com sucesso no preview.
-- [x] Integração visual do e-book commitada; push para `origin/main` em andamento.
+- [x] Auditoria responsive concluída em desktop (1440px), tablet (768px) e mobile (375px), sem overflow horizontal; console limpo e imagens com `alt`.
+- [x] Selo nativo da plataforma desativado via configuração `branding.hideManusBadge`; o aviso “Temporary preview” permanece apenas no preview do Manus e não representa a publicação final.
+- [x] Hotmart oficial `P107153571O` verificado com resposta HTTP 200; placeholders Hotmart/Kiwify dos demais produtos foram preservados sem alteração.
+- [ ] Commit/push e publicação da otimização mobile desta sessão ainda pendentes.
