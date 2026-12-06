@@ -12,6 +12,7 @@ import About from "./pages/About";
 import Contact from "./pages/Contact";
 import Legal from "./pages/Legal";
 import { AccountPage, AdminPage, LibraryPage } from "./pages/PrivatePages";
+import QuintinoAssistant from "./components/site/QuintinoAssistant";
 
 function PublicRouter() {
   return <Switch><Route path="/" component={Home} /><Route path="/shop" component={Shop} /><Route path="/about" component={About} /><Route path="/contact" component={Contact} /><Route path="/privacy"><Legal type="privacy" /></Route><Route path="/terms"><Legal type="terms" /></Route><Route path="/account" component={AccountPage} /><Route path="/library" component={LibraryPage} /><Route path="/admin" component={AdminPage} /><Route path="/404" component={NotFound} /><Route component={NotFound} /></Switch>;
@@ -24,6 +25,6 @@ function AppFrame() {
   return isPrivate ? <PublicRouter /> : <SiteShell locale={locale} onLocaleChange={setLocale}><PublicRouter /></SiteShell>;
 }
 
-function App() { return <ErrorBoundary><ThemeProvider defaultTheme="light"><LocaleProvider><TooltipProvider><Toaster /><AppFrame /></TooltipProvider></LocaleProvider></ThemeProvider></ErrorBoundary>; }
+function App() { return <ErrorBoundary><ThemeProvider defaultTheme="light"><LocaleProvider><TooltipProvider><Toaster /><AppFrame /><QuintinoAssistant /></TooltipProvider></LocaleProvider></ThemeProvider></ErrorBoundary>; }
 
 export default App;
