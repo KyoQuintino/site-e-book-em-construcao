@@ -438,7 +438,26 @@ const productCatalog: Product[] = [
       en: { title: "Viver em Paz para Morrer em Paz", description: "Digital e-book: Viver em Paz para Morrer em Paz. See the title details and purchase information.", category: "Digital library" },
       es: { title: "Viver em Paz para Morrer em Paz", description: "E-book digital: Viver em Paz para Morrer em Paz. Consulta los detalles del título y la información de compra.", category: "Biblioteca digital" },
     },
-  }
+  },
+
+  {
+    id: "capa-devocional", title: "Devocional", eyebrow: "Novo no catálogo", category: "Biblioteca digital",
+    description: "E-book digital: Devocional. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "Confira no checkout", compareAt: "", access: "Acesso pelo checkout Hotmart", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Conheça a proposta do e-book", "Acesse a compra pela Hotmart"], coverTone: "coral", checkout: { hotmart: "https://go.hotmart.com/V107767990Y", kiwify: "" },
+    translations: {
+      pt: { title: "Devocional", description: "E-book digital: Devocional. Consulte os detalhes do conteúdo e as informações de compra.", category: "Biblioteca digital" },
+      en: { title: "Devocional", description: "Digital e-book: Devocional. See the title details and purchase information.", category: "Digital library" },
+      es: { title: "Devocional", description: "E-book digital: Devocional. Consulta los detalles del título y la información de compra.", category: "Biblioteca digital" },
+    },
+  },
+  {
+    id: "capa-detox-perfeito", title: "Detox Perfeito", eyebrow: "Novo no catálogo", category: "Biblioteca digital",
+    description: "E-book digital: Detox Perfeito. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "Confira no checkout", compareAt: "", access: "Acesso pelo checkout Hotmart", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Conheça a proposta do e-book", "Acesse a compra pela Hotmart"], coverTone: "lime", checkout: { hotmart: "https://go.hotmart.com/K106566519N", kiwify: "" },
+    translations: {
+      pt: { title: "Detox Perfeito", description: "E-book digital: Detox Perfeito. Consulte os detalhes do conteúdo e as informações de compra.", category: "Biblioteca digital" },
+      en: { title: "Detox Perfeito", description: "Digital e-book: Detox Perfeito. See the title details and purchase information.", category: "Digital library" },
+      es: { title: "Detox Perfeito", description: "E-book digital: Detox Perfeito. Consulta los detalles del título y la información de compra.", category: "Biblioteca digital" },
+    },
+  },
 ];
 
 // Ordena o catálogo pelo título em português, sem alterar capas, descrições ou checkouts.
