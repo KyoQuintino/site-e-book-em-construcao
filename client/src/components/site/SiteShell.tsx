@@ -1,5 +1,5 @@
 import { Link, useLocation } from "wouter";
-import { ArrowUpRight, BookOpen, ChevronDown, Menu, Sparkles, X } from "lucide-react";
+import { ArrowUpRight, BookOpen, ChevronDown, Menu, Moon, Sparkles, Sun, X } from "lucide-react";
 import { useState } from "react";
 import { business, copy, type Locale } from "@/data/catalog";
 
@@ -14,6 +14,13 @@ export function BrandMark({ compact = false }: { compact?: boolean }) {
 
 export function SiteHeader({ locale, onLocaleChange }: { locale: Locale; onLocaleChange: (locale: Locale) => void }) {
   const [open, setOpen] = useState(false);
+  const [darkMode, setDarkMode] = useState(() => typeof document !== "undefined" && document.documentElement.dataset.theme === "dark");
+  const toggleTheme = () => {
+    const next = !darkMode;
+    setDarkMode(next);
+    document.documentElement.dataset.theme = next ? "dark" : "light";
+    try { window.localStorage.setItem("dq-theme", next ? "dark" : "light"); } catch { /* armazenamento indisponível */ }
+  };
   const [location] = useLocation();
   const t = copy[locale];
   const links = [
@@ -38,6 +45,7 @@ export function SiteHeader({ locale, onLocaleChange }: { locale: Locale; onLocal
             </select>
             <ChevronDown size={14} aria-hidden="true" />
           </label>
+          <button type="button" className="theme-toggle" onClick={toggleTheme} aria-label={darkMode ? "Ativar tema claro" : "Ativar tema escuro"} aria-pressed={darkMode}><span className="theme-toggle__icon">{darkMode ? <Sun size={16} aria-hidden="true" /> : <Moon size={16} aria-hidden="true" />}</span><span className="theme-toggle__label">{darkMode ? "Claro" : "Escuro"}</span></button>
           <Link href="/account" className="account-link"><BookOpen size={16} aria-hidden="true" /><span>{t.nav.account}</span></Link>
           <button type="button" className="menu-button" aria-expanded={open} aria-controls="main-navigation" onClick={() => setOpen((value) => !value)} aria-label={open ? "Fechar menu" : "Abrir menu"}>{open ? <X size={21} /> : <Menu size={21} />}</button>
         </div>
