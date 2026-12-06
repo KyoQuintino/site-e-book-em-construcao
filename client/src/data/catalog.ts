@@ -57,7 +57,7 @@ export const products: Product[] = [
       "/manus-storage/public/async-images/V5e93BI46kVSfKTOxWL2I8/image-3.webp",
       "/manus-storage/public/async-images/V5e93BI46kVSfKTOxWL2I8/image-5.webp",
     ],
-    checkout: { hotmart: "https://pay.hotmart.com/P107153571O", kiwify: "https://pay.kiwify.com.br/SEU-LINK-ENSINANDO-A-ORAR" },
+    checkout: { hotmart: "https://go.hotmart.com/P107153571O", kiwify: "https://pay.kiwify.com.br/SEU-LINK-ENSINANDO-A-ORAR" },
     translations: {
       pt: { title: "Ensinando a Criança a Orar", description: "Um guia prático e amoroso para ensinar seu filho a orar.", category: "Família e fé" },
       en: { title: "Teaching Your Child to Pray", description: "A practical and loving guide to help your child learn to pray.", category: "Family and faith" },
@@ -112,7 +112,7 @@ export const products: Product[] = [
   },,
   {
     id: "capa-10-sucos", title: "10 Sucos", eyebrow: "Novo no catálogo", category: "Biblioteca digital",
-    description: "E-book digital: 10 Sucos. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "Preço a definir", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "coral", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/10%20Sucos.jpg", checkout: { hotmart: "", kiwify: "" },
+    description: "E-book digital: 10 Sucos. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "Preço a definir", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "coral", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/10%20Sucos.jpg", checkout: { hotmart: "https://go.hotmart.com/F107560667W", kiwify: "" },
     translations: {
       pt: { title: "10 Sucos", description: "E-book digital: 10 Sucos. Consulte os detalhes do conteúdo e as informações de compra.", category: "Biblioteca digital" },
       en: { title: "10 Sucos", description: "Digital e-book: 10 Sucos. See the title details and purchase information.", category: "Digital library" },
@@ -120,12 +120,12 @@ export const products: Product[] = [
     },
   },
   {
-    id: "capa-100-sucos-medicinais", title: "100 Sucos Medicinais", eyebrow: "Novo no catálogo", category: "Biblioteca digital",
-    description: "E-book digital: 100 Sucos Medicinais. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "Preço a definir", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "lavender", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/100-sucos-medicinas.jpg", checkout: { hotmart: "", kiwify: "" },
+    id: "capa-100-sucos-medicinais", title: "100 Sucos", eyebrow: "Novo no catálogo", category: "Biblioteca digital",
+    description: "E-book digital: 100 Sucos. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "Preço a definir", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "lavender", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/100-sucos-medicinas.jpg", checkout: { hotmart: "https://go.hotmart.com/F108486675S", kiwify: "" },
     translations: {
-      pt: { title: "100 Sucos Medicinais", description: "E-book digital: 100 Sucos Medicinais. Consulte os detalhes do conteúdo e as informações de compra.", category: "Biblioteca digital" },
-      en: { title: "100 Sucos Medicinais", description: "Digital e-book: 100 Sucos Medicinais. See the title details and purchase information.", category: "Digital library" },
-      es: { title: "100 Sucos Medicinais", description: "E-book digital: 100 Sucos Medicinais. Consulta los detalles del título y la información de compra.", category: "Biblioteca digital" },
+      pt: { title: "100 Sucos", description: "E-book digital: 100 Sucos. Consulte os detalhes do conteúdo e as informações de compra.", category: "Biblioteca digital" },
+      en: { title: "100 Sucos", description: "Digital e-book: 100 Sucos Medicinais. See the title details and purchase information.", category: "Digital library" },
+      es: { title: "100 Sucos", description: "E-book digital: 100 Sucos Medicinais. Consulta los detalles del título y la información de compra.", category: "Biblioteca digital" },
     },
   },
   {
