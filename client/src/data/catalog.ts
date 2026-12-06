@@ -17,6 +17,9 @@ export type Product = {
   benefits: string[];
   featured?: boolean;
   coverTone: "coral" | "lavender" | "lime";
+  image?: string;
+  heroImage?: string;
+  gallery?: string[];
   checkout: { hotmart: string; kiwify: string };
   translations: Record<Locale, { title: string; description: string; category: string }>;
 };
@@ -31,27 +34,34 @@ export const business = {
 
 export const products: Product[] = [
   {
-    id: "metodo-foco",
-    title: "Método Foco Leve",
-    eyebrow: "E-book em destaque",
-    category: "Produtividade",
-    description: "Um sistema enxuto para organizar prioridades, proteger sua energia e terminar a semana com avanço real.",
-    promise: "Pare de colecionar listas. Comece a concluir o que importa.",
-    price: "R$ 29,90",
-    compareAt: "R$ 59,90",
+    id: "ensinando-crianca-orar",
+    title: "Ensinando a Criança a Orar",
+    eyebrow: "E-book selecionado",
+    category: "Família e fé",
+    description: "Um guia prático e amoroso para ajudar pais a tornar a oração simples, natural e cheia de significado.",
+    promise: "Plante uma semente de fé na infância.",
+    price: "Confira no checkout",
+    compareAt: "",
     access: "Acesso imediato",
-    pages: "74 páginas",
-    bonus: "Planner semanal + mapa de prioridades",
-    audience: "Para quem sente que trabalha muito, mas termina pouco.",
-    objections: ["Não tenho tempo para mais um método.", "Já tentei vários planners.", "Minha rotina muda o tempo todo."],
-    benefits: ["Escolha 3 prioridades sem culpa", "Crie uma semana visual em 15 minutos", "Use rituais simples para manter ritmo"],
+    pages: "Guia completo",
+    bonus: "Atividades e orações para o dia a dia",
+    audience: "Para pais e responsáveis de crianças de 3 a 10 anos.",
+    objections: ["Não sei por onde começar.", "Quero falar sobre Deus sem palavras difíceis.", "Minha rotina é corrida e imprevisível."],
+    benefits: ["Passo a passo simples para ensinar a orar", "Atividades que aproximam pais e filhos", "Orações adaptadas para cada fase da infância"],
     featured: true,
     coverTone: "coral",
-    checkout: { hotmart: "https://pay.hotmart.com/SEU-LINK-FOCO", kiwify: "https://pay.kiwify.com.br/SEU-LINK-FOCO" },
+    image: "/manus-storage/public/async-images/V5e93BI46kVSfKTOxWL2I8/image-4.webp",
+    heroImage: "/manus-storage/public/async-images/V5e93BI46kVSfKTOxWL2I8/image-1.webp",
+    gallery: [
+      "/manus-storage/public/async-images/V5e93BI46kVSfKTOxWL2I8/image-2.webp",
+      "/manus-storage/public/async-images/V5e93BI46kVSfKTOxWL2I8/image-3.webp",
+      "/manus-storage/public/async-images/V5e93BI46kVSfKTOxWL2I8/image-5.webp",
+    ],
+    checkout: { hotmart: "https://pay.hotmart.com/P107153571O", kiwify: "https://pay.kiwify.com.br/SEU-LINK-ENSINANDO-A-ORAR" },
     translations: {
-      pt: { title: "Método Foco Leve", description: "Um sistema enxuto para terminar a semana com avanço real.", category: "Produtividade" },
-      en: { title: "The Light Focus Method", description: "A simple system to finish the week with meaningful progress.", category: "Productivity" },
-      es: { title: "Método Enfoque Ligero", description: "Un sistema sencillo para terminar la semana con progreso real.", category: "Productividad" },
+      pt: { title: "Ensinando a Criança a Orar", description: "Um guia prático e amoroso para ensinar seu filho a orar.", category: "Família e fé" },
+      en: { title: "Teaching Your Child to Pray", description: "A practical and loving guide to help your child learn to pray.", category: "Family and faith" },
+      es: { title: "Enseñando a los Niños a Orar", description: "Una guía práctica y amorosa para enseñar a tu hijo a orar.", category: "Familia y fe" },
     },
   },
   {

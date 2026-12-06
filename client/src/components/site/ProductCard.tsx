@@ -3,9 +3,10 @@ import { Link } from "wouter";
 import { copy, type Locale, type Product } from "@/data/catalog";
 
 export function CoverArt({ product, large = false }: { product: Product; large?: boolean }) {
-  return <div className={`cover-art cover-art--${product.coverTone} ${large ? "cover-art--large" : ""}`} aria-label={`Capa provisória de ${product.title}`} role="img">
+  return <div className={`cover-art cover-art--${product.coverTone} ${large ? "cover-art--large" : ""}`}>
+    {product.image && <img className="cover-art__image" src={product.image} alt={`Prévia visual do e-book ${product.title}`} />}
     <div className="cover-art__grain" />
-    <div className="cover-art__topline"><span>DQ / 00{product.id === "metodo-foco" ? "1" : product.id === "conteudo-que-conecta" ? "2" : "3"}</span><span>e-book</span></div>
+    <div className="cover-art__topline"><span>DQ / 00{product.id === "ensinando-crianca-orar" ? "1" : product.id === "conteudo-que-conecta" ? "2" : "3"}</span><span>e-book</span></div>
     <div className="cover-art__type">{product.eyebrow.replace("E-book em destaque", "Destaque")}</div>
     <h3>{product.title}</h3>
     <div className="cover-art__footer"><span>DigitalQuintino</span><span>2026</span></div>
@@ -32,7 +33,7 @@ export function ProductOffer({ product, locale }: { product: Product; locale: Lo
   const localized = product.translations[locale];
   return <section className="offer-panel">
     <div className="offer-panel__visual"><div className="offer-sticker">{t.featured}</div><CoverArt product={product} large /></div>
-    <div className="offer-panel__content"><span className="eyebrow">{product.eyebrow}</span><h2>{localized.title}</h2><p className="offer-promise">{product.promise}</p><p className="offer-desc">{localized.description}</p><div className="offer-stats"><span><b>{product.pages}</b><small>{locale === "pt" ? "conteúdo" : locale === "en" ? "of content" : "de contenido"}</small></span><span><b>{product.access}</b><small>{locale === "pt" ? "sem espera" : locale === "en" ? "no waiting" : "sin espera"}</small></span><span><b>{product.bonus}</b><small>{locale === "pt" ? "bônus incluso" : locale === "en" ? "included bonus" : "bono incluido"}</small></span></div><div className="offer-buy"><div><span className="old-price">{product.compareAt}</span><strong>{product.price}</strong></div><a className="button button--coral" href={product.checkout.hotmart} target="_blank" rel="noreferrer">{t.buyNow} <ArrowUpRight size={17} aria-hidden="true" /></a></div><span className="checkout-note"><LockKeyhole size={14} aria-hidden="true" /> Checkout seguro via Hotmart ou Kiwify · links editáveis</span></div>
+    <div className="offer-panel__content"><span className="eyebrow">{product.eyebrow}</span><h2>{localized.title}</h2><p className="offer-promise">{product.promise}</p><p className="offer-desc">{localized.description}</p><div className="offer-stats"><span><b>{product.pages}</b><small>{locale === "pt" ? "conteúdo" : locale === "en" ? "of content" : "de contenido"}</small></span><span><b>{product.access}</b><small>{locale === "pt" ? "sem espera" : locale === "en" ? "no waiting" : "sin espera"}</small></span><span><b>{product.bonus}</b><small>{locale === "pt" ? "incluído" : locale === "en" ? "included" : "incluido"}</small></span></div><div className="offer-buy"><div>{product.compareAt && <span className="old-price">{product.compareAt}</span>}<strong>{product.price}</strong></div><a className="button button--coral" href={product.checkout.hotmart} target="_blank" rel="noreferrer">{t.buyNow} <ArrowUpRight size={17} aria-hidden="true" /></a></div><span className="checkout-note"><LockKeyhole size={14} aria-hidden="true" /> Checkout seguro via Hotmart ou Kiwify · links editáveis</span></div>
   </section>;
 }
 

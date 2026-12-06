@@ -3,7 +3,7 @@
 ## Storefront público multilíngue
 - [x] A página inicial apresenta a oferta principal, banner promocional, categorias, livro em destaque, benefícios, prova de valor sem dados fabricados e CTAs para catálogo e compra.
 - [x] O site oferece seletor de idioma claro para português, inglês e espanhol, com textos principais preparados para alternância.
-- [x] O catálogo exibe cards de e-book com capa editável, categoria, preço placeholder, destaque, benefícios, bônus, faixa de preço e links de checkout Hotmart/Kiwify configuráveis.
+- [x] O catálogo exibe o e-book real “Ensinando a Criança a Orar”, com copy, benefícios, conteúdo incluso, imagens editoriais e link Hotmart confirmado; o link Kiwify permanece editável.
 - [x] As rotas públicas incluem Home, Shop/Catalog, About, Contact, Privacy e Terms, com navegação consistente e conteúdo público indexável.
 
 ## Área do cliente e biblioteca
@@ -24,4 +24,4 @@
 
 ## Qualidade e entrega
 - [x] Diagnósticos TypeScript, build, servidor de desenvolvimento e rotas principais foram verificados; `/api/health`, `/manus-routes.json` e `/manifest.webmanifest` respondem com sucesso no preview.
-- [x] Checkpoint final salvo no repositório canônico na branch `main` com o SHA `66aaa07175dafc04c1fbe25dd389fc21b5212e0a`.
+- [x] Integração visual do e-book commitada; push para `origin/main` em andamento.

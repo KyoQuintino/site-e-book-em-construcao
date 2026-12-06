@@ -1,6 +1,6 @@
 # DigitalQuintino — brand spec provisória
 
-A marca ainda não forneceu logo oficial, fotos de produto ou detalhes empresariais. Este projeto usa um wordmark provisório com monograma DQ, capas editoriais abstratas e dados marcados como placeholders para serem substituídos sem alterar a arquitetura.
+A marca ainda não forneceu logo oficial ou detalhes empresariais. O wordmark/monograma DQ continua provisório, enquanto o e-book selecionado já usa uma família visual original, devocional e acolhedora.
 
 ## Tokens
 - Coral de ação: `#F45B4C`
@@ -14,8 +14,15 @@ A marca ainda não forneceu logo oficial, fotos de produto ou detalhes empresari
 - Display/UI de destaque: Space Grotesk.
 - Leitura e interface: DM Sans.
 
-## Assets pendentes
+## Assets
+- E-book selecionado: `Ensinando a Criança a Orar — Guia Prático para Pais`.
+- Hero: `/manus-storage/public/async-images/V5e93BI46kVSfKTOxWL2I8/image-1.webp`.
+- Pai e filho: `/manus-storage/public/async-images/V5e93BI46kVSfKTOxWL2I8/image-2.webp`.
+- Família: `/manus-storage/public/async-images/V5e93BI46kVSfKTOxWL2I8/image-3.webp`.
+- Prévia de páginas: `/manus-storage/public/async-images/V5e93BI46kVSfKTOxWL2I8/image-4.webp`.
+- Banner: `/manus-storage/public/async-images/V5e93BI46kVSfKTOxWL2I8/image-5.webp`.
+
+## Pendências editáveis
 - Logo oficial: substituir o wordmark provisório.
-- Capas reais: substituir `coverTone`/composição placeholder em `client/src/data/catalog.ts`.
-- Links oficiais Hotmart/Kiwify: substituir os URLs placeholder no catálogo.
+- Checkout alternativo Kiwify: substituir o URL placeholder no catálogo quando fornecido.
 - Dados empresariais, suporte e redes sociais: substituir tokens em `client/src/data/catalog.ts`.
