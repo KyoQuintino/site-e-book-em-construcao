@@ -1,0 +1,42 @@
+import { ArrowUpRight, BookOpen, Check, Gift, LockKeyhole } from "lucide-react";
+import { Link } from "wouter";
+import { copy, type Locale, type Product } from "@/data/catalog";
+
+export function CoverArt({ product, large = false }: { product: Product; large?: boolean }) {
+  return <div className={`cover-art cover-art--${product.coverTone} ${large ? "cover-art--large" : ""}`} aria-label={`Capa provisória de ${product.title}`} role="img">
+    <div className="cover-art__grain" />
+    <div className="cover-art__topline"><span>DQ / 00{product.id === "metodo-foco" ? "1" : product.id === "conteudo-que-conecta" ? "2" : "3"}</span><span>e-book</span></div>
+    <div className="cover-art__type">{product.eyebrow.replace("E-book em destaque", "Destaque")}</div>
+    <h3>{product.title}</h3>
+    <div className="cover-art__footer"><span>DigitalQuintino</span><span>2026</span></div>
+  </div>;
+}
+
+export function ProductCard({ product, locale }: { product: Product; locale: Locale }) {
+  const t = copy[locale];
+  const localized = product.translations[locale];
+  return <article className="product-card">
+    <Link href={`/shop?product=${product.id}`} className="product-card__cover-link" aria-label={`${t.details}: ${localized.title}`}><CoverArt product={product} /></Link>
+    <div className="product-card__body">
+      <div className="eyebrow-row"><span className="eyebrow">{localized.category}</span>{product.featured && <span className="featured-pill">{t.featured}</span>}</div>
+      <h3><Link href={`/shop?product=${product.id}`}>{localized.title}</Link></h3>
+      <p>{localized.description}</p>
+      <div className="product-card__meta"><strong>{product.price}</strong><span>{product.access}</span></div>
+      <Link className="card-action" href={`/shop?product=${product.id}`}>{t.details} <ArrowUpRight size={16} aria-hidden="true" /></Link>
+    </div>
+  </article>;
+}
+
+export function ProductOffer({ product, locale }: { product: Product; locale: Locale }) {
+  const t = copy[locale];
+  const localized = product.translations[locale];
+  return <section className="offer-panel">
+    <div className="offer-panel__visual"><div className="offer-sticker">{t.featured}</div><CoverArt product={product} large /></div>
+    <div className="offer-panel__content"><span className="eyebrow">{product.eyebrow}</span><h2>{localized.title}</h2><p className="offer-promise">{product.promise}</p><p className="offer-desc">{localized.description}</p><div className="offer-stats"><span><b>{product.pages}</b><small>{locale === "pt" ? "conteúdo" : locale === "en" ? "of content" : "de contenido"}</small></span><span><b>{product.access}</b><small>{locale === "pt" ? "sem espera" : locale === "en" ? "no waiting" : "sin espera"}</small></span><span><b>{product.bonus}</b><small>{locale === "pt" ? "bônus incluso" : locale === "en" ? "included bonus" : "bono incluido"}</small></span></div><div className="offer-buy"><div><span className="old-price">{product.compareAt}</span><strong>{product.price}</strong></div><a className="button button--coral" href={product.checkout.hotmart} target="_blank" rel="noreferrer">{t.buyNow} <ArrowUpRight size={17} aria-hidden="true" /></a></div><span className="checkout-note"><LockKeyhole size={14} aria-hidden="true" /> Checkout seguro via Hotmart ou Kiwify · links editáveis</span></div>
+  </section>;
+}
+
+export function BenefitsStrip({ locale }: { locale: Locale }) {
+  const t = copy[locale];
+  return <div className="benefits-strip"><div><span className="benefit-icon"><BookOpen size={18} /></span><strong>{t.benefitOne}</strong><p>Sem enrolação, com exemplos aplicáveis.</p></div><div><span className="benefit-icon"><Check size={18} /></span><strong>{t.benefitTwo}</strong><p>Uma ideia para colocar em prática hoje.</p></div><div><span className="benefit-icon"><Gift size={18} /></span><strong>{t.benefitThree}</strong><p>Volte quando quiser, no seu ritmo.</p></div></div>;
+}

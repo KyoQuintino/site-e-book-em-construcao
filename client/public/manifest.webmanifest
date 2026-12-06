@@ -1,0 +1,16 @@
+{
+  "name": "DigitalQuintino — E-books para avançar",
+  "short_name": "DigitalQuintino",
+  "description": "Uma biblioteca de e-books práticos para transformar intenção em próximo passo.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fbf7f0",
+  "theme_color": "#12263a",
+  "lang": "pt-BR",
+  "icons": [{
+    "src": "/favicon.svg",
+    "sizes": "any",
+    "type": "image/svg+xml",
+    "purpose": "any maskable"
+  }]
+}

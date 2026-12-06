@@ -1,25 +1,20 @@
-import { Button } from "@/components/ui/button";
-import { Loader2 } from "lucide-react";
-import { Streamdown } from 'streamdown';
+import { ArrowDownRight, ArrowRight, Check, CirclePlay, Quote, Sparkles } from "lucide-react";
+import { Link } from "wouter";
+import { useLocale } from "@/contexts/LocaleContext";
+import { business, copy, products } from "@/data/catalog";
+import { BenefitsStrip, ProductCard, ProductOffer } from "@/components/site/ProductCard";
 
-/**
- * All content in this page are only for example, replace with your own feature implementation
- * When building pages, remember your instructions in Frontend Workflow, Frontend Best Practices, Design Guide and Common Pitfalls
- */
 export default function Home() {
-  // If theme is switchable in App.tsx, we can implement theme toggling like this:
-  // const { theme, toggleTheme } = useTheme();
-
-  return (
-    <div className="min-h-screen flex flex-col">
-      <main>
-        {/* Example: lucide-react for icons */}
-        <Loader2 className="animate-spin" />
-        Example Page
-        {/* Example: Streamdown for markdown rendering */}
-        <Streamdown>Any **markdown** content</Streamdown>
-        <Button variant="default">Example Button</Button>
-      </main>
-    </div>
-  );
+  const { locale } = useLocale();
+  const t = copy[locale];
+  const featured = products[0];
+  return <>
+    <section className="hero-section"><div className="container hero-grid"><div className="hero-copy"><span className="eyebrow eyebrow--with-mark"><span className="eyebrow-mark"><Sparkles size={13} /></span>{t.heroKicker}</span><h1>{t.heroTitle}</h1><p>{t.heroBody}</p><div className="hero-actions"><Link href="/shop" className="button button--coral">{t.explore} <ArrowRight size={18} /></Link><a href="#how-it-works" className="button button--ghost"><CirclePlay size={17} /> {t.howItWorks}</a></div><div className="hero-proof"><div className="proof-avatars"><span>R</span><span>M</span><span>A</span></div><p><strong>Uma biblioteca que acompanha você.</strong><br />Acesso digital, simples e sem prazo.</p></div></div><div className="hero-visual"><div className="hero-note hero-note--top">Ideias que viram ação <ArrowDownRight size={17} /></div><div className="hero-cover-stack"><div className="hero-card hero-card--back"><span>03</span><strong>rotina<br />com intenção</strong></div><div className="hero-card hero-card--front"><div className="hero-card__top"><span>DQ / 001</span><span>e-book</span></div><div><small>MÉTODO PRÁTICO</small><h2>Método<br /><em>Foco</em> Leve</h2></div><div className="hero-card__bottom"><span>DigitalQuintino</span><span>2026</span></div></div></div><div className="hero-note hero-note--bottom"><span className="note-dot" /> leitura que cabe na vida real</div></div></div></section>
+    <div className="container"><BenefitsStrip locale={locale} /></div>
+    <section className="section section--offer"><div className="container"><div className="section-heading"><div><span className="eyebrow">{t.featured}</span><h2>Comece pelo livro que<br /><em>destrava a semana.</em></h2></div><Link href="/shop" className="text-link">{t.viewAll} <ArrowRight size={17} /></Link></div><ProductOffer product={featured} locale={locale} /></div></section>
+    <section className="section section--catalog"><div className="container"><div className="section-heading"><div><span className="eyebrow">A coleção</span><h2>Uma ideia para<br /><em>cada momento.</em></h2></div><div className="section-heading__note">Livros digitais para quem quer clareza<br />sem transformar tudo em complicação.</div></div><div className="product-grid">{products.slice(1).map((product) => <ProductCard key={product.id} product={product} locale={locale} />)}</div></div></section>
+    <section id="how-it-works" className="section section--dark"><div className="container how-grid"><div><span className="eyebrow eyebrow--light">Como funciona</span><h2>Do clique à<br /><em>primeira página.</em></h2><p className="dark-copy">Uma jornada curta, segura e feita para não interromper seu ritmo.</p><Link href="/shop" className="button button--lime">Escolher meu e-book <ArrowRight size={17} /></Link></div><div className="steps"><div className="step"><span>01</span><div><h3>Escolha uma leitura</h3><p>Veja os temas e encontre o título que conversa com o seu momento.</p></div></div><div className="step"><span>02</span><div><h3>Finalize no checkout</h3><p>O pagamento acontece no Hotmart ou Kiwify, com segurança.</p></div></div><div className="step"><span>03</span><div><h3>Abra e avance</h3><p>Receba seu acesso e leia no seu ritmo, de qualquer dispositivo.</p></div></div></div></div></section>
+    <section className="section section--why"><div className="container why-grid"><div className="why-stamp"><span>DQ</span><strong>Leituras<br />com intenção</strong><small>desde 2026</small></div><div><span className="eyebrow">O jeito DigitalQuintino</span><h2>{t.why}</h2><p>{t.whyBody}</p><div className="check-list"><span><Check size={16} /> Curadoria sem ruído</span><span><Check size={16} /> Ferramentas que cabem no dia</span><span><Check size={16} /> Linguagem que respeita seu ritmo</span></div><Link href="/about" className="text-link">Conheça a DigitalQuintino <ArrowRight size={17} /></Link></div></div></section>
+    <section className="section section--quote"><div className="container quote-card"><Quote size={38} /><blockquote>“Um bom e-book não ocupa espaço na estante. Ele abre espaço na cabeça.”</blockquote><div className="quote-author"><span>— uma ideia da casa</span><span className="quote-rule" /> <span>{business.name}</span></div></div></section>
+  </>;
 }

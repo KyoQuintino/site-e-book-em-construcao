@@ -1,48 +1,29 @@
 import { Toaster } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import NotFound from "@/pages/NotFound";
-import { Route, Switch } from "wouter";
+import { Route, Switch, useLocation } from "wouter";
 import ErrorBoundary from "./components/ErrorBoundary";
 import { ThemeProvider } from "./contexts/ThemeContext";
+import { LocaleProvider, useLocale } from "./contexts/LocaleContext";
+import { SiteShell } from "./components/site/SiteShell";
 import Home from "./pages/Home";
+import Shop from "./pages/Shop";
+import About from "./pages/About";
+import Contact from "./pages/Contact";
+import Legal from "./pages/Legal";
+import { AccountPage, AdminPage, LibraryPage } from "./pages/PrivatePages";
 
-// NOTE: About pages
-// - When the app has many pages, lazy-load them instead of importing each one above:
-//   `const Foo = lazy(() => import("./pages/Foo"))`, and wrap `<Switch>` in `<Suspense>`
-// - A page imported above is fetched on every load, and Preview requests each source file
-//   separately, so the number of requests grows with the number of pages
-
-function Router() {
-  // make sure to consider if you need authentication for certain routes
-  return (
-    <Switch>
-      <Route path={"/"} component={Home} />
-      <Route path={"/404"} component={NotFound} />
-      {/* Final fallback route */}
-      <Route component={NotFound} />
-    </Switch>
-  );
+function PublicRouter() {
+  return <Switch><Route path="/" component={Home} /><Route path="/shop" component={Shop} /><Route path="/about" component={About} /><Route path="/contact" component={Contact} /><Route path="/privacy"><Legal type="privacy" /></Route><Route path="/terms"><Legal type="terms" /></Route><Route path="/account" component={AccountPage} /><Route path="/library" component={LibraryPage} /><Route path="/admin" component={AdminPage} /><Route path="/404" component={NotFound} /><Route component={NotFound} /></Switch>;
 }
 
-// NOTE: About Theme
-// - First choose a default theme according to your design style (dark or light bg), than change color palette in index.css
-//   to keep consistent foreground/background color across components
-// - If you want to make theme switchable, pass `switchable` ThemeProvider and use `useTheme` hook
-
-function App() {
-  return (
-    <ErrorBoundary>
-      <ThemeProvider
-        defaultTheme="light"
-        // switchable
-      >
-        <TooltipProvider>
-          <Toaster />
-          <Router />
-        </TooltipProvider>
-      </ThemeProvider>
-    </ErrorBoundary>
-  );
+function AppFrame() {
+  const { locale, setLocale } = useLocale();
+  const [location] = useLocation();
+  const isPrivate = ["/account", "/library", "/admin"].includes(location);
+  return isPrivate ? <PublicRouter /> : <SiteShell locale={locale} onLocaleChange={setLocale}><PublicRouter /></SiteShell>;
 }
+
+function App() { return <ErrorBoundary><ThemeProvider defaultTheme="light"><LocaleProvider><TooltipProvider><Toaster /><AppFrame /></TooltipProvider></LocaleProvider></ThemeProvider></ErrorBoundary>; }
 
 export default App;
