@@ -32,7 +32,7 @@ export const business = {
   promise: "Leituras práticas para transformar intenção em próximo passo.",
 };
 
-export const products: Product[] = [
+const productCatalog: Product[] = [
   {
     id: "ensinando-crianca-orar",
     title: "Ensinando a Criança a Orar",
@@ -417,6 +417,11 @@ export const products: Product[] = [
     },
   }
 ];
+
+// Ordena o catálogo pelo título em português, sem alterar capas, descrições ou checkouts.
+export const products: Product[] = [...productCatalog].sort((a, b) =>
+  a.title.localeCompare(b.title, "pt-BR", { sensitivity: "base", numeric: true })
+);
 
 export const copy: Record<Locale, {
   nav: { home: string; shop: string; about: string; contact: string; account: string; library: string };
