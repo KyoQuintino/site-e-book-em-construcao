@@ -3,14 +3,9 @@ import { Link } from "wouter";
 import { copy, type Locale, type Product } from "@/data/catalog";
 
 export function CoverArt({ product, large = false }: { product: Product; large?: boolean }) {
-  return <div className={`cover-art cover-art--${product.coverTone} ${large ? "cover-art--large" : ""}`}>
-    {product.image && <img className="cover-art__image" src={product.image} alt={`Prévia visual do e-book ${product.title}`} width={large ? 265 : 180} height={large ? 373 : 254} loading={large ? "eager" : "lazy"} decoding="async" />}
-    <div className="cover-art__grain" />
-    <div className="cover-art__topline"><span>DQ / 00{product.id === "ensinando-crianca-orar" ? "1" : product.id === "conteudo-que-conecta" ? "2" : "3"}</span><span>e-book</span></div>
-    <div className="cover-art__type">{product.eyebrow.replace("E-book em destaque", "Destaque")}</div>
-    <h3>{product.title}</h3>
-    <div className="cover-art__footer"><span>DigitalQuintino</span><span>2026</span></div>
-  </div>;
+  const sizeClass = large ? "cover-art--large" : "";
+  if (product.image) return <div className={`cover-art cover-art--real-image ${sizeClass}`}><img className="cover-art__image" src={product.image} alt={`Capa do e-book ${product.title}`} width={large ? 265 : 180} height={large ? 373 : 254} loading={large ? "eager" : "lazy"} decoding="async" /></div>;
+  return <div className={`cover-art cover-art--${product.coverTone} ${sizeClass}`}><div className="cover-art__grain" /><div className="cover-art__topline"><span>DQ / 00{product.id === "ensinando-crianca-orar" ? "1" : product.id === "conteudo-que-conecta" ? "2" : "3"}</span><span>e-book</span></div><div className="cover-art__type">{product.eyebrow.replace("E-book em destaque", "Destaque")}</div><h3>{product.title}</h3><div className="cover-art__footer"><span>DigitalQuintino</span><span>2026</span></div></div>;
 }
 
 export function ProductCard({ product, locale }: { product: Product; locale: Locale }) {
@@ -24,7 +19,7 @@ export function ProductCard({ product, locale }: { product: Product; locale: Loc
       <p>{localized.description}</p>
       <ul className="product-card__benefits" aria-label={`Benefícios de ${localized.title}`}>{product.benefits.slice(0, 2).map((benefit) => <li key={benefit}><Check size={13} aria-hidden="true" /> {benefit}</li>)}</ul>
       <div className="product-card__meta"><strong>{product.price}</strong><span>{product.access}</span></div>
-      <div className="product-card__actions"><Link className="card-action" href={`/shop?product=${product.id}`}>{t.details} <ArrowUpRight size={16} aria-hidden="true" /></Link><a className="card-buy" href={product.checkout.hotmart} target="_blank" rel="noreferrer">{t.buyNow} <ArrowUpRight size={15} aria-hidden="true" /></a></div>
+      <div className="product-card__actions"><Link className="card-action" href={`/shop?product=${product.id}`}>{t.details} <ArrowUpRight size={16} aria-hidden="true" /></Link>{product.checkout.hotmart ? <a className="card-buy" href={product.checkout.hotmart} target="_blank" rel="noreferrer">{t.buyNow} <ArrowUpRight size={15} aria-hidden="true" /></a> : <span className="card-buy" aria-disabled="true">Compra em breve</span>}</div>
     </div>
   </article>;
 }

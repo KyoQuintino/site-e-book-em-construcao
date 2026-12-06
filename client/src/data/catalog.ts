@@ -109,7 +109,313 @@ export const products: Product[] = [
       en: { title: "Intentional Routine", description: "Small adjustments for more possible, consistent days.", category: "Life design" },
       es: { title: "Rutina con Intención", description: "Pequeños ajustes para construir días más posibles.", category: "Vida práctica" },
     },
+  },,
+  {
+    id: "capa-10-sucos", title: "10 Sucos", eyebrow: "Novo no catálogo", category: "Biblioteca digital",
+    description: "E-book digital: 10 Sucos. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "Preço a definir", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "coral", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/10%20Sucos.jpg", checkout: { hotmart: "", kiwify: "" },
+    translations: {
+      pt: { title: "10 Sucos", description: "E-book digital: 10 Sucos. Consulte os detalhes do conteúdo e as informações de compra.", category: "Biblioteca digital" },
+      en: { title: "10 Sucos", description: "Digital e-book: 10 Sucos. See the title details and purchase information.", category: "Digital library" },
+      es: { title: "10 Sucos", description: "E-book digital: 10 Sucos. Consulta los detalles del título y la información de compra.", category: "Biblioteca digital" },
+    },
   },
+  {
+    id: "capa-100-sucos-medicinais", title: "100 Sucos Medicinais", eyebrow: "Novo no catálogo", category: "Biblioteca digital",
+    description: "E-book digital: 100 Sucos Medicinais. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "Preço a definir", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "lavender", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/100-sucos-medicinas.jpg", checkout: { hotmart: "", kiwify: "" },
+    translations: {
+      pt: { title: "100 Sucos Medicinais", description: "E-book digital: 100 Sucos Medicinais. Consulte os detalhes do conteúdo e as informações de compra.", category: "Biblioteca digital" },
+      en: { title: "100 Sucos Medicinais", description: "Digital e-book: 100 Sucos Medicinais. See the title details and purchase information.", category: "Digital library" },
+      es: { title: "100 Sucos Medicinais", description: "E-book digital: 100 Sucos Medicinais. Consulta los detalles del título y la información de compra.", category: "Biblioteca digital" },
+    },
+  },
+  {
+    id: "capa-101-sucos-detox", title: "101 Sucos Detox", eyebrow: "Novo no catálogo", category: "Biblioteca digital",
+    description: "E-book digital: 101 Sucos Detox. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "Preço a definir", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "lime", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/101-sucos-detox-cover.jpg", checkout: { hotmart: "", kiwify: "" },
+    translations: {
+      pt: { title: "101 Sucos Detox", description: "E-book digital: 101 Sucos Detox. Consulte os detalhes do conteúdo e as informações de compra.", category: "Biblioteca digital" },
+      en: { title: "101 Sucos Detox", description: "Digital e-book: 101 Sucos Detox. See the title details and purchase information.", category: "Digital library" },
+      es: { title: "101 Sucos Detox", description: "E-book digital: 101 Sucos Detox. Consulta los detalles del título y la información de compra.", category: "Biblioteca digital" },
+    },
+  },
+  {
+    id: "capa-21-dias", title: "21 Dias", eyebrow: "Novo no catálogo", category: "Biblioteca digital",
+    description: "E-book digital: 21 Dias. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "Preço a definir", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "coral", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/21-dias.jpg", checkout: { hotmart: "", kiwify: "" },
+    translations: {
+      pt: { title: "21 Dias", description: "E-book digital: 21 Dias. Consulte os detalhes do conteúdo e as informações de compra.", category: "Biblioteca digital" },
+      en: { title: "21 Dias", description: "Digital e-book: 21 Dias. See the title details and purchase information.", category: "Digital library" },
+      es: { title: "21 Dias", description: "E-book digital: 21 Dias. Consulta los detalles del título y la información de compra.", category: "Biblioteca digital" },
+    },
+  },
+  {
+    id: "capa-40-dias", title: "40 Dias", eyebrow: "Novo no catálogo", category: "Biblioteca digital",
+    description: "E-book digital: 40 Dias. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "Preço a definir", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "lavender", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/40-dias.jpg", checkout: { hotmart: "", kiwify: "" },
+    translations: {
+      pt: { title: "40 Dias", description: "E-book digital: 40 Dias. Consulte os detalhes do conteúdo e as informações de compra.", category: "Biblioteca digital" },
+      en: { title: "40 Dias", description: "Digital e-book: 40 Dias. See the title details and purchase information.", category: "Digital library" },
+      es: { title: "40 Dias", description: "E-book digital: 40 Dias. Consulta los detalles del título y la información de compra.", category: "Biblioteca digital" },
+    },
+  },
+  {
+    id: "capa-a-biblia-que-voce-nao-leu", title: "A Bíblia que Você Não Leu", eyebrow: "Novo no catálogo", category: "Biblioteca digital",
+    description: "E-book digital: A Bíblia que Você Não Leu. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "Preço a definir", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "lime", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/A-Biblia-que-voce-nao-leu.jpg", checkout: { hotmart: "", kiwify: "" },
+    translations: {
+      pt: { title: "A Bíblia que Você Não Leu", description: "E-book digital: A Bíblia que Você Não Leu. Consulte os detalhes do conteúdo e as informações de compra.", category: "Biblioteca digital" },
+      en: { title: "A Bíblia que Você Não Leu", description: "Digital e-book: A Bíblia que Você Não Leu. See the title details and purchase information.", category: "Digital library" },
+      es: { title: "A Bíblia que Você Não Leu", description: "E-book digital: A Bíblia que Você Não Leu. Consulta los detalles del título y la información de compra.", category: "Biblioteca digital" },
+    },
+  },
+  {
+    id: "capa-a-sutil-arte-de-ligar", title: "A Sutil Arte de Ligar", eyebrow: "Novo no catálogo", category: "Biblioteca digital",
+    description: "E-book digital: A Sutil Arte de Ligar. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "Preço a definir", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "coral", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/A-Sutil-Arte-de-Ligar.jpg", checkout: { hotmart: "", kiwify: "" },
+    translations: {
+      pt: { title: "A Sutil Arte de Ligar", description: "E-book digital: A Sutil Arte de Ligar. Consulte os detalhes do conteúdo e as informações de compra.", category: "Biblioteca digital" },
+      en: { title: "A Sutil Arte de Ligar", description: "Digital e-book: A Sutil Arte de Ligar. See the title details and purchase information.", category: "Digital library" },
+      es: { title: "A Sutil Arte de Ligar", description: "E-book digital: A Sutil Arte de Ligar. Consulta los detalles del título y la información de compra.", category: "Biblioteca digital" },
+    },
+  },
+  {
+    id: "capa-a-arte-da-guerra-nicolau", title: "A Arte da Guerra — Nicolau", eyebrow: "Novo no catálogo", category: "Biblioteca digital",
+    description: "E-book digital: A Arte da Guerra — Nicolau. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "Preço a definir", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "lavender", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/A-arte-da-guerra-Nicolau.jpg", checkout: { hotmart: "", kiwify: "" },
+    translations: {
+      pt: { title: "A Arte da Guerra — Nicolau", description: "E-book digital: A Arte da Guerra — Nicolau. Consulte os detalhes do conteúdo e as informações de compra.", category: "Biblioteca digital" },
+      en: { title: "A Arte da Guerra — Nicolau", description: "Digital e-book: A Arte da Guerra — Nicolau. See the title details and purchase information.", category: "Digital library" },
+      es: { title: "A Arte da Guerra — Nicolau", description: "E-book digital: A Arte da Guerra — Nicolau. Consulta los detalles del título y la información de compra.", category: "Biblioteca digital" },
+    },
+  },
+  {
+    id: "capa-a-arte-da-guerra-sun-tzu", title: "A Arte da Guerra — Sun Tzu", eyebrow: "Novo no catálogo", category: "Biblioteca digital",
+    description: "E-book digital: A Arte da Guerra — Sun Tzu. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "Preço a definir", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "lime", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/A-arte-da-guerra-sun-tzu.jpg", checkout: { hotmart: "", kiwify: "" },
+    translations: {
+      pt: { title: "A Arte da Guerra — Sun Tzu", description: "E-book digital: A Arte da Guerra — Sun Tzu. Consulte os detalhes do conteúdo e as informações de compra.", category: "Biblioteca digital" },
+      en: { title: "A Arte da Guerra — Sun Tzu", description: "Digital e-book: A Arte da Guerra — Sun Tzu. See the title details and purchase information.", category: "Digital library" },
+      es: { title: "A Arte da Guerra — Sun Tzu", description: "E-book digital: A Arte da Guerra — Sun Tzu. Consulta los detalles del título y la información de compra.", category: "Biblioteca digital" },
+    },
+  },
+  {
+    id: "capa-a-triade-do-tempo", title: "A Tríade do Tempo", eyebrow: "Novo no catálogo", category: "Biblioteca digital",
+    description: "E-book digital: A Tríade do Tempo. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "Preço a definir", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "coral", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/A-tr%C3%ADade-do-tempo.jpg", checkout: { hotmart: "", kiwify: "" },
+    translations: {
+      pt: { title: "A Tríade do Tempo", description: "E-book digital: A Tríade do Tempo. Consulte os detalhes do conteúdo e as informações de compra.", category: "Biblioteca digital" },
+      en: { title: "A Tríade do Tempo", description: "Digital e-book: A Tríade do Tempo. See the title details and purchase information.", category: "Digital library" },
+      es: { title: "A Tríade do Tempo", description: "E-book digital: A Tríade do Tempo. Consulta los detalles del título y la información de compra.", category: "Biblioteca digital" },
+    },
+  },
+  {
+    id: "capa-armadura-de-deus", title: "Armadura de Deus", eyebrow: "Novo no catálogo", category: "Biblioteca digital",
+    description: "E-book digital: Armadura de Deus. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "Preço a definir", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "lavender", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/Armadura-de-deus.jpg", checkout: { hotmart: "", kiwify: "" },
+    translations: {
+      pt: { title: "Armadura de Deus", description: "E-book digital: Armadura de Deus. Consulte os detalhes do conteúdo e as informações de compra.", category: "Biblioteca digital" },
+      en: { title: "Armadura de Deus", description: "Digital e-book: Armadura de Deus. See the title details and purchase information.", category: "Digital library" },
+      es: { title: "Armadura de Deus", description: "E-book digital: Armadura de Deus. Consulta los detalles del título y la información de compra.", category: "Biblioteca digital" },
+    },
+  },
+  {
+    id: "capa-as-7-leis-espirituais", title: "As 7 Leis Espirituais", eyebrow: "Novo no catálogo", category: "Biblioteca digital",
+    description: "E-book digital: As 7 Leis Espirituais. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "Preço a definir", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "lime", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/As-7-Leis-Espirituais.jpg", checkout: { hotmart: "", kiwify: "" },
+    translations: {
+      pt: { title: "As 7 Leis Espirituais", description: "E-book digital: As 7 Leis Espirituais. Consulte os detalhes do conteúdo e as informações de compra.", category: "Biblioteca digital" },
+      en: { title: "As 7 Leis Espirituais", description: "Digital e-book: As 7 Leis Espirituais. See the title details and purchase information.", category: "Digital library" },
+      es: { title: "As 7 Leis Espirituais", description: "E-book digital: As 7 Leis Espirituais. Consulta los detalles del título y la información de compra.", category: "Biblioteca digital" },
+    },
+  },
+  {
+    id: "capa-foco", title: "Foco", eyebrow: "Novo no catálogo", category: "Biblioteca digital",
+    description: "E-book digital: Foco. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "Preço a definir", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "coral", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/Foco.jpg", checkout: { hotmart: "", kiwify: "" },
+    translations: {
+      pt: { title: "Foco", description: "E-book digital: Foco. Consulte os detalhes do conteúdo e as informações de compra.", category: "Biblioteca digital" },
+      en: { title: "Foco", description: "Digital e-book: Foco. See the title details and purchase information.", category: "Digital library" },
+      es: { title: "Foco", description: "E-book digital: Foco. Consulta los detalles del título y la información de compra.", category: "Biblioteca digital" },
+    },
+  },
+  {
+    id: "capa-lei-da-atracao", title: "Lei da Atração", eyebrow: "Novo no catálogo", category: "Biblioteca digital",
+    description: "E-book digital: Lei da Atração. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "Preço a definir", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "lavender", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/Lei-da-atra%C3%A7%C3%A3o.jpg", checkout: { hotmart: "", kiwify: "" },
+    translations: {
+      pt: { title: "Lei da Atração", description: "E-book digital: Lei da Atração. Consulte os detalhes do conteúdo e as informações de compra.", category: "Biblioteca digital" },
+      en: { title: "Lei da Atração", description: "Digital e-book: Lei da Atração. See the title details and purchase information.", category: "Digital library" },
+      es: { title: "Lei da Atração", description: "E-book digital: Lei da Atração. Consulta los detalles del título y la información de compra.", category: "Biblioteca digital" },
+    },
+  },
+  {
+    id: "capa-mindset", title: "Mindset", eyebrow: "Novo no catálogo", category: "Biblioteca digital",
+    description: "E-book digital: Mindset. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "Preço a definir", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "lime", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/Mindset.jpg", checkout: { hotmart: "", kiwify: "" },
+    translations: {
+      pt: { title: "Mindset", description: "E-book digital: Mindset. Consulte os detalhes do conteúdo e as informações de compra.", category: "Biblioteca digital" },
+      en: { title: "Mindset", description: "Digital e-book: Mindset. See the title details and purchase information.", category: "Digital library" },
+      es: { title: "Mindset", description: "E-book digital: Mindset. Consulta los detalles del título y la información de compra.", category: "Biblioteca digital" },
+    },
+  },
+  {
+    id: "capa-nunca-pare-de-aprender", title: "Nunca Pare de Aprender", eyebrow: "Novo no catálogo", category: "Biblioteca digital",
+    description: "E-book digital: Nunca Pare de Aprender. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "Preço a definir", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "coral", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/Nunca-pare-de-aprender.jpg", checkout: { hotmart: "", kiwify: "" },
+    translations: {
+      pt: { title: "Nunca Pare de Aprender", description: "E-book digital: Nunca Pare de Aprender. Consulte os detalhes do conteúdo e as informações de compra.", category: "Biblioteca digital" },
+      en: { title: "Nunca Pare de Aprender", description: "Digital e-book: Nunca Pare de Aprender. See the title details and purchase information.", category: "Digital library" },
+      es: { title: "Nunca Pare de Aprender", description: "E-book digital: Nunca Pare de Aprender. Consulta los detalles del título y la información de compra.", category: "Biblioteca digital" },
+    },
+  },
+  {
+    id: "capa-o-codigo-secreto", title: "O Código Secreto", eyebrow: "Novo no catálogo", category: "Biblioteca digital",
+    description: "E-book digital: O Código Secreto. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "Preço a definir", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "lavender", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/O-c%C3%B3digo-secreto.jpg", checkout: { hotmart: "", kiwify: "" },
+    translations: {
+      pt: { title: "O Código Secreto", description: "E-book digital: O Código Secreto. Consulte os detalhes do conteúdo e as informações de compra.", category: "Biblioteca digital" },
+      en: { title: "O Código Secreto", description: "Digital e-book: O Código Secreto. See the title details and purchase information.", category: "Digital library" },
+      es: { title: "O Código Secreto", description: "E-book digital: O Código Secreto. Consulta los detalles del título y la información de compra.", category: "Biblioteca digital" },
+    },
+  },
+  {
+    id: "capa-os-pre-socrates", title: "Os Pré-Sócrates", eyebrow: "Novo no catálogo", category: "Biblioteca digital",
+    description: "E-book digital: Os Pré-Sócrates. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "Preço a definir", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "lime", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/Os-Pr%C3%A9-S%C3%B3crates.jpg", checkout: { hotmart: "", kiwify: "" },
+    translations: {
+      pt: { title: "Os Pré-Sócrates", description: "E-book digital: Os Pré-Sócrates. Consulte os detalhes do conteúdo e as informações de compra.", category: "Biblioteca digital" },
+      en: { title: "Os Pré-Sócrates", description: "Digital e-book: Os Pré-Sócrates. See the title details and purchase information.", category: "Digital library" },
+      es: { title: "Os Pré-Sócrates", description: "E-book digital: Os Pré-Sócrates. Consulta los detalles del título y la información de compra.", category: "Biblioteca digital" },
+    },
+  },
+  {
+    id: "capa-voce-pode-curar-sua-vida", title: "Você Pode Curar Sua Vida", eyebrow: "Novo no catálogo", category: "Biblioteca digital",
+    description: "E-book digital: Você Pode Curar Sua Vida. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "Preço a definir", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "coral", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/Voc%C3%AA-pode-curar-sua-vida.jpg", checkout: { hotmart: "", kiwify: "" },
+    translations: {
+      pt: { title: "Você Pode Curar Sua Vida", description: "E-book digital: Você Pode Curar Sua Vida. Consulte os detalhes do conteúdo e as informações de compra.", category: "Biblioteca digital" },
+      en: { title: "Você Pode Curar Sua Vida", description: "Digital e-book: Você Pode Curar Sua Vida. See the title details and purchase information.", category: "Digital library" },
+      es: { title: "Você Pode Curar Sua Vida", description: "E-book digital: Você Pode Curar Sua Vida. Consulta los detalles del título y la información de compra.", category: "Biblioteca digital" },
+    },
+  },
+  {
+    id: "capa-antimedo", title: "Antimedo", eyebrow: "Novo no catálogo", category: "Biblioteca digital",
+    description: "E-book digital: Antimedo. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "Preço a definir", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "lavender", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/antimedo.jpg", checkout: { hotmart: "", kiwify: "" },
+    translations: {
+      pt: { title: "Antimedo", description: "E-book digital: Antimedo. Consulte os detalhes do conteúdo e as informações de compra.", category: "Biblioteca digital" },
+      en: { title: "Antimedo", description: "Digital e-book: Antimedo. See the title details and purchase information.", category: "Digital library" },
+      es: { title: "Antimedo", description: "E-book digital: Antimedo. Consulta los detalles del título y la información de compra.", category: "Biblioteca digital" },
+    },
+  },
+  {
+    id: "capa-como-fazer-amigos-e-influenciar-pessoas", title: "Como Fazer Amigos e Influenciar Pessoas", eyebrow: "Novo no catálogo", category: "Biblioteca digital",
+    description: "E-book digital: Como Fazer Amigos e Influenciar Pessoas. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "Preço a definir", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "lime", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/como-fazer-amigos-e-influenciar.jpg", checkout: { hotmart: "", kiwify: "" },
+    translations: {
+      pt: { title: "Como Fazer Amigos e Influenciar Pessoas", description: "E-book digital: Como Fazer Amigos e Influenciar Pessoas. Consulte os detalhes do conteúdo e as informações de compra.", category: "Biblioteca digital" },
+      en: { title: "Como Fazer Amigos e Influenciar Pessoas", description: "Digital e-book: Como Fazer Amigos e Influenciar Pessoas. See the title details and purchase information.", category: "Digital library" },
+      es: { title: "Como Fazer Amigos e Influenciar Pessoas", description: "E-book digital: Como Fazer Amigos e Influenciar Pessoas. Consulta los detalles del título y la información de compra.", category: "Biblioteca digital" },
+    },
+  },
+  {
+    id: "capa-forcas-para-recomecar", title: "Forças para Recomeçar", eyebrow: "Novo no catálogo", category: "Biblioteca digital",
+    description: "E-book digital: Forças para Recomeçar. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "Preço a definir", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "coral", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/forcas-para-recomecar.jpg", checkout: { hotmart: "", kiwify: "" },
+    translations: {
+      pt: { title: "Forças para Recomeçar", description: "E-book digital: Forças para Recomeçar. Consulte os detalhes do conteúdo e as informações de compra.", category: "Biblioteca digital" },
+      en: { title: "Forças para Recomeçar", description: "Digital e-book: Forças para Recomeçar. See the title details and purchase information.", category: "Digital library" },
+      es: { title: "Forças para Recomeçar", description: "E-book digital: Forças para Recomeçar. Consulta los detalles del título y la información de compra.", category: "Biblioteca digital" },
+    },
+  },
+  {
+    id: "capa-lideranca-com-proposito", title: "Liderança com Propósito", eyebrow: "Novo no catálogo", category: "Biblioteca digital",
+    description: "E-book digital: Liderança com Propósito. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "Preço a definir", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "lavender", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/lideran%C3%A7a-com-prop%C3%B3sito.jpg", checkout: { hotmart: "", kiwify: "" },
+    translations: {
+      pt: { title: "Liderança com Propósito", description: "E-book digital: Liderança com Propósito. Consulte os detalhes do conteúdo e as informações de compra.", category: "Biblioteca digital" },
+      en: { title: "Liderança com Propósito", description: "Digital e-book: Liderança com Propósito. See the title details and purchase information.", category: "Digital library" },
+      es: { title: "Liderança com Propósito", description: "E-book digital: Liderança com Propósito. Consulta los detalles del título y la información de compra.", category: "Biblioteca digital" },
+    },
+  },
+  {
+    id: "capa-limite-zero", title: "Limite Zero", eyebrow: "Novo no catálogo", category: "Biblioteca digital",
+    description: "E-book digital: Limite Zero. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "Preço a definir", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "lime", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/limite-zero.jpg", checkout: { hotmart: "", kiwify: "" },
+    translations: {
+      pt: { title: "Limite Zero", description: "E-book digital: Limite Zero. Consulte os detalhes do conteúdo e as informações de compra.", category: "Biblioteca digital" },
+      en: { title: "Limite Zero", description: "Digital e-book: Limite Zero. See the title details and purchase information.", category: "Digital library" },
+      es: { title: "Limite Zero", description: "E-book digital: Limite Zero. Consulta los detalles del título y la información de compra.", category: "Biblioteca digital" },
+    },
+  },
+  {
+    id: "capa-mais-esperto-que-o-diabo", title: "Mais Esperto que o Diabo", eyebrow: "Novo no catálogo", category: "Biblioteca digital",
+    description: "E-book digital: Mais Esperto que o Diabo. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "Preço a definir", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "coral", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/mais-esperto-que-o-diabo.jpg", checkout: { hotmart: "", kiwify: "" },
+    translations: {
+      pt: { title: "Mais Esperto que o Diabo", description: "E-book digital: Mais Esperto que o Diabo. Consulte os detalhes do conteúdo e as informações de compra.", category: "Biblioteca digital" },
+      en: { title: "Mais Esperto que o Diabo", description: "Digital e-book: Mais Esperto que o Diabo. See the title details and purchase information.", category: "Digital library" },
+      es: { title: "Mais Esperto que o Diabo", description: "E-book digital: Mais Esperto que o Diabo. Consulta los detalles del título y la información de compra.", category: "Biblioteca digital" },
+    },
+  },
+  {
+    id: "capa-mentes-brilhantes", title: "Mentes Brilhantes", eyebrow: "Novo no catálogo", category: "Biblioteca digital",
+    description: "E-book digital: Mentes Brilhantes. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "Preço a definir", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "lavender", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/mentes-brilhantes.jpg", checkout: { hotmart: "", kiwify: "" },
+    translations: {
+      pt: { title: "Mentes Brilhantes", description: "E-book digital: Mentes Brilhantes. Consulte os detalhes do conteúdo e as informações de compra.", category: "Biblioteca digital" },
+      en: { title: "Mentes Brilhantes", description: "Digital e-book: Mentes Brilhantes. See the title details and purchase information.", category: "Digital library" },
+      es: { title: "Mentes Brilhantes", description: "E-book digital: Mentes Brilhantes. Consulta los detalles del título y la información de compra.", category: "Biblioteca digital" },
+    },
+  },
+  {
+    id: "capa-o-poder-da-oracao", title: "O Poder da Oração", eyebrow: "Novo no catálogo", category: "Biblioteca digital",
+    description: "E-book digital: O Poder da Oração. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "Preço a definir", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "lime", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/o-poder-da-ora%C3%A7%C3%A3o.jpg", checkout: { hotmart: "", kiwify: "" },
+    translations: {
+      pt: { title: "O Poder da Oração", description: "E-book digital: O Poder da Oração. Consulte os detalhes do conteúdo e as informações de compra.", category: "Biblioteca digital" },
+      en: { title: "O Poder da Oração", description: "Digital e-book: O Poder da Oração. See the title details and purchase information.", category: "Digital library" },
+      es: { title: "O Poder da Oração", description: "E-book digital: O Poder da Oração. Consulta los detalles del título y la información de compra.", category: "Biblioteca digital" },
+    },
+  },
+  {
+    id: "capa-os-5-principios", title: "Os 5 Princípios", eyebrow: "Novo no catálogo", category: "Biblioteca digital",
+    description: "E-book digital: Os 5 Princípios. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "Preço a definir", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "coral", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/os%205%20Princ%C3%ADpios.jpg", checkout: { hotmart: "", kiwify: "" },
+    translations: {
+      pt: { title: "Os 5 Princípios", description: "E-book digital: Os 5 Princípios. Consulte os detalhes do conteúdo e as informações de compra.", category: "Biblioteca digital" },
+      en: { title: "Os 5 Princípios", description: "Digital e-book: Os 5 Princípios. See the title details and purchase information.", category: "Digital library" },
+      es: { title: "Os 5 Princípios", description: "E-book digital: Os 5 Princípios. Consulta los detalles del título y la información de compra.", category: "Biblioteca digital" },
+    },
+  },
+  {
+    id: "capa-parabolas-de-jesus", title: "Parábolas de Jesus", eyebrow: "Novo no catálogo", category: "Biblioteca digital",
+    description: "E-book digital: Parábolas de Jesus. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "Preço a definir", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "lavender", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/par%C3%A1bolas-de-Jesus.jpg", checkout: { hotmart: "", kiwify: "" },
+    translations: {
+      pt: { title: "Parábolas de Jesus", description: "E-book digital: Parábolas de Jesus. Consulte os detalhes do conteúdo e as informações de compra.", category: "Biblioteca digital" },
+      en: { title: "Parábolas de Jesus", description: "Digital e-book: Parábolas de Jesus. See the title details and purchase information.", category: "Digital library" },
+      es: { title: "Parábolas de Jesus", description: "E-book digital: Parábolas de Jesus. Consulta los detalles del título y la información de compra.", category: "Biblioteca digital" },
+    },
+  },
+  {
+    id: "capa-pnl", title: "PNL", eyebrow: "Novo no catálogo", category: "Biblioteca digital",
+    description: "E-book digital: PNL. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "Preço a definir", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "lime", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/pnl-cover-q70.jpg", checkout: { hotmart: "", kiwify: "" },
+    translations: {
+      pt: { title: "PNL", description: "E-book digital: PNL. Consulte os detalhes do conteúdo e as informações de compra.", category: "Biblioteca digital" },
+      en: { title: "PNL", description: "Digital e-book: PNL. See the title details and purchase information.", category: "Digital library" },
+      es: { title: "PNL", description: "E-book digital: PNL. Consulta los detalles del título y la información de compra.", category: "Biblioteca digital" },
+    },
+  },
+  {
+    id: "capa-por-que-fazemos-o-que-fazemos", title: "Por Que Fazemos o Que Fazemos", eyebrow: "Novo no catálogo", category: "Biblioteca digital",
+    description: "E-book digital: Por Que Fazemos o Que Fazemos. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "Preço a definir", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "coral", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/porque%20fazemos%20o%20que%20fazemos.jpg", checkout: { hotmart: "", kiwify: "" },
+    translations: {
+      pt: { title: "Por Que Fazemos o Que Fazemos", description: "E-book digital: Por Que Fazemos o Que Fazemos. Consulte os detalhes do conteúdo e as informações de compra.", category: "Biblioteca digital" },
+      en: { title: "Por Que Fazemos o Que Fazemos", description: "Digital e-book: Por Que Fazemos o Que Fazemos. See the title details and purchase information.", category: "Digital library" },
+      es: { title: "Por Que Fazemos o Que Fazemos", description: "E-book digital: Por Que Fazemos o Que Fazemos. Consulta los detalles del título y la información de compra.", category: "Biblioteca digital" },
+    },
+  },
+  {
+    id: "capa-saia-do-caixao", title: "Saia do Caixão", eyebrow: "Novo no catálogo", category: "Biblioteca digital",
+    description: "E-book digital: Saia do Caixão. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "Preço a definir", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "lavender", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/sai-do-caixao.jpg", checkout: { hotmart: "", kiwify: "" },
+    translations: {
+      pt: { title: "Saia do Caixão", description: "E-book digital: Saia do Caixão. Consulte os detalhes do conteúdo e as informações de compra.", category: "Biblioteca digital" },
+      en: { title: "Saia do Caixão", description: "Digital e-book: Saia do Caixão. See the title details and purchase information.", category: "Digital library" },
+      es: { title: "Saia do Caixão", description: "E-book digital: Saia do Caixão. Consulta los detalles del título y la información de compra.", category: "Biblioteca digital" },
+    },
+  },
+  {
+    id: "capa-salmos", title: "Salmos", eyebrow: "Novo no catálogo", category: "Biblioteca digital",
+    description: "E-book digital: Salmos. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "Preço a definir", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "lime", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/salmos-capa.jpg", checkout: { hotmart: "", kiwify: "" },
+    translations: {
+      pt: { title: "Salmos", description: "E-book digital: Salmos. Consulte os detalhes do conteúdo e as informações de compra.", category: "Biblioteca digital" },
+      en: { title: "Salmos", description: "Digital e-book: Salmos. See the title details and purchase information.", category: "Digital library" },
+      es: { title: "Salmos", description: "E-book digital: Salmos. Consulta los detalles del título y la información de compra.", category: "Biblioteca digital" },
+    },
+  },
+  {
+    id: "capa-viver-em-paz-para-morrer-em-paz", title: "Viver em Paz para Morrer em Paz", eyebrow: "Novo no catálogo", category: "Biblioteca digital",
+    description: "E-book digital: Viver em Paz para Morrer em Paz. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "Preço a definir", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "coral", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/viver-em-paz-para-morrer-em-paz.jpg", checkout: { hotmart: "", kiwify: "" },
+    translations: {
+      pt: { title: "Viver em Paz para Morrer em Paz", description: "E-book digital: Viver em Paz para Morrer em Paz. Consulte os detalhes do conteúdo e as informações de compra.", category: "Biblioteca digital" },
+      en: { title: "Viver em Paz para Morrer em Paz", description: "Digital e-book: Viver em Paz para Morrer em Paz. See the title details and purchase information.", category: "Digital library" },
+      es: { title: "Viver em Paz para Morrer em Paz", description: "E-book digital: Viver em Paz para Morrer em Paz. Consulta los detalles del título y la información de compra.", category: "Biblioteca digital" },
+    },
+  }
 ];
 
 export const copy: Record<Locale, {
