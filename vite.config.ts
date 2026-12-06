@@ -171,6 +171,8 @@ function vitePluginPublicPlatformConfig(): Plugin {
 const plugins = [vitePluginPublicPlatformConfig(), react(), tailwindcss(), jsxLocPlugin(), vitePluginManusDebugCollector()];
 
 export default defineConfig({
+  // GitHub Pages serves this project from a repository subpath.
+  base: process.env.GITHUB_ACTIONS === "true" ? "/site-e-book-em-construcao/" : "/",
   plugins,
   resolve: {
     alias: {
