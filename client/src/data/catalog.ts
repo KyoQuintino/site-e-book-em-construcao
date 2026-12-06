@@ -40,7 +40,7 @@ const productCatalog: Product[] = [
     category: "Família e fé",
     description: "Um guia prático e amoroso para ajudar pais a tornar a oração simples, natural e cheia de significado.",
     promise: "Plante uma semente de fé na infância.",
-    price: "Confira no checkout",
+    price: "R$ 29,90",
     compareAt: "",
     access: "Acesso imediato",
     pages: "Guia completo",
@@ -71,8 +71,8 @@ const productCatalog: Product[] = [
     category: "Marketing",
     description: "Um mapa de mensagens para criar conteúdo mais claro, humano e fácil de transformar em oportunidade.",
     promise: "Troque posts aleatórios por uma comunicação que conduz.",
-    price: "R$ 39,90",
-    compareAt: "R$ 79,90",
+    price: "R$ 29,90",
+    compareAt: "",
     access: "Acesso imediato",
     pages: "96 páginas",
     bonus: "Banco de 50 prompts editáveis",
@@ -94,8 +94,8 @@ const productCatalog: Product[] = [
     category: "Vida prática",
     description: "Pequenos ajustes para construir dias mais possíveis, consistentes e alinhados ao que você valoriza.",
     promise: "Menos cobrança. Mais presença no que já é importante.",
-    price: "R$ 24,90",
-    compareAt: "R$ 49,90",
+    price: "R$ 29,90",
+    compareAt: "",
     access: "Acesso imediato",
     pages: "61 páginas",
     bonus: "Áudio-guia de reflexão",
@@ -112,7 +112,7 @@ const productCatalog: Product[] = [
   },
   {
     id: "capa-10-sucos", title: "10 Sucos", eyebrow: "Novo no catálogo", category: "Biblioteca digital",
-    description: "E-book digital: 10 Sucos. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "Preço a definir", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "coral", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/10%20Sucos.jpg", checkout: { hotmart: "https://go.hotmart.com/F107560667W", kiwify: "" },
+    description: "E-book digital: 10 Sucos. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "R$ 29,90", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "coral", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/10%20Sucos.jpg", checkout: { hotmart: "https://go.hotmart.com/F107560667W", kiwify: "" },
     translations: {
       pt: { title: "10 Sucos", description: "E-book digital: 10 Sucos. Consulte os detalhes do conteúdo e as informações de compra.", category: "Biblioteca digital" },
       en: { title: "10 Sucos", description: "Digital e-book: 10 Sucos. See the title details and purchase information.", category: "Digital library" },
@@ -121,7 +121,7 @@ const productCatalog: Product[] = [
   },
   {
     id: "capa-100-sucos-medicinais", title: "100 Sucos", eyebrow: "Novo no catálogo", category: "Biblioteca digital",
-    description: "E-book digital: 100 Sucos. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "Preço a definir", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "lavender", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/100-sucos-medicinas.jpg", checkout: { hotmart: "https://go.hotmart.com/F108486675S", kiwify: "" },
+    description: "E-book digital: 100 Sucos. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "R$ 29,90", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "lavender", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/100-sucos-medicinas.jpg", checkout: { hotmart: "https://go.hotmart.com/F108486675S", kiwify: "" },
     translations: {
       pt: { title: "100 Sucos", description: "E-book digital: 100 Sucos. Consulte os detalhes do conteúdo e as informações de compra.", category: "Biblioteca digital" },
       en: { title: "100 Sucos", description: "Digital e-book: 100 Sucos Medicinais. See the title details and purchase information.", category: "Digital library" },
@@ -130,7 +130,7 @@ const productCatalog: Product[] = [
   },
   {
     id: "capa-101-sucos-detox", title: "101 Sucos Detox", eyebrow: "Novo no catálogo", category: "Biblioteca digital",
-    description: "E-book digital: 101 Sucos Detox. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "Preço a definir", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "lime", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/101-sucos-detox-cover.jpg", checkout: { hotmart: "", kiwify: "" },
+    description: "E-book digital: 101 Sucos Detox. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "R$ 29,90", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "lime", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/101-sucos-detox-cover.jpg", checkout: { hotmart: "", kiwify: "" },
     translations: {
       pt: { title: "101 Sucos Detox", description: "E-book digital: 101 Sucos Detox. Consulte os detalhes do conteúdo e as informações de compra.", category: "Biblioteca digital" },
       en: { title: "101 Sucos Detox", description: "Digital e-book: 101 Sucos Detox. See the title details and purchase information.", category: "Digital library" },
@@ -139,7 +139,7 @@ const productCatalog: Product[] = [
   },
   {
     id: "capa-21-dias", title: "21 Dias", eyebrow: "Novo no catálogo", category: "Biblioteca digital",
-    description: "E-book digital: 21 Dias. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "Preço a definir", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "coral", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/21-dias.jpg", checkout: { hotmart: "", kiwify: "" },
+    description: "E-book digital: 21 Dias. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "R$ 29,90", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "coral", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/21-dias.jpg", checkout: { hotmart: "", kiwify: "" },
     translations: {
       pt: { title: "21 Dias", description: "E-book digital: 21 Dias. Consulte os detalhes do conteúdo e as informações de compra.", category: "Biblioteca digital" },
       en: { title: "21 Dias", description: "Digital e-book: 21 Dias. See the title details and purchase information.", category: "Digital library" },
@@ -148,7 +148,7 @@ const productCatalog: Product[] = [
   },
   {
     id: "capa-40-dias", title: "40 Dias com Deus", eyebrow: "Novo no catálogo", category: "Biblioteca digital",
-    description: "E-book digital: 40 Dias com Deus. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "Confira no checkout", compareAt: "", access: "Acesso imediato", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Confira a apresentação do e-book", "Acesse o conteúdo pelo checkout Hotmart"], coverTone: "lavender", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/40-dias.jpg", checkout: { hotmart: "https://go.hotmart.com/T107963872D", kiwify: "" },
+    description: "E-book digital: 40 Dias com Deus. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "R$ 29,90", compareAt: "", access: "Acesso imediato", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Confira a apresentação do e-book", "Acesse o conteúdo pelo checkout Hotmart"], coverTone: "lavender", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/40-dias.jpg", checkout: { hotmart: "https://go.hotmart.com/T107963872D", kiwify: "" },
     translations: {
       pt: { title: "40 Dias com Deus", description: "E-book digital: 40 Dias com Deus. Consulte os detalhes do conteúdo e as informações de compra.", category: "Biblioteca digital" },
       en: { title: "40 Dias com Deus", description: "Digital e-book: 40 Dias. See the title details and purchase information.", category: "Digital library" },
@@ -157,7 +157,7 @@ const productCatalog: Product[] = [
   },
   {
     id: "capa-a-biblia-que-voce-nao-leu", title: "A Bíblia que Você Não Leu", eyebrow: "Novo no catálogo", category: "Biblioteca digital",
-    description: "E-book digital: A Bíblia que Você Não Leu. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "Preço a definir", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "lime", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/A-Biblia-que-voce-nao-leu.jpg", checkout: { hotmart: "https://go.hotmart.com/U107490929E", kiwify: "" },
+    description: "E-book digital: A Bíblia que Você Não Leu. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "R$ 29,90", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "lime", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/A-Biblia-que-voce-nao-leu.jpg", checkout: { hotmart: "https://go.hotmart.com/U107490929E", kiwify: "" },
     translations: {
       pt: { title: "A Bíblia que Você Não Leu", description: "E-book digital: A Bíblia que Você Não Leu. Consulte os detalhes do conteúdo e as informações de compra.", category: "Biblioteca digital" },
       en: { title: "A Bíblia que Você Não Leu", description: "Digital e-book: A Bíblia que Você Não Leu. See the title details and purchase information.", category: "Digital library" },
@@ -166,7 +166,7 @@ const productCatalog: Product[] = [
   },
   {
     id: "capa-a-sutil-arte-de-ligar", title: "A Sutil Arte de Ligar", eyebrow: "Novo no catálogo", category: "Biblioteca digital",
-    description: "E-book digital: A Sutil Arte de Ligar. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "Preço a definir", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "coral", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/A-Sutil-Arte-de-Ligar.jpg", checkout: { hotmart: "", kiwify: "" },
+    description: "E-book digital: A Sutil Arte de Ligar. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "R$ 29,90", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "coral", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/A-Sutil-Arte-de-Ligar.jpg", checkout: { hotmart: "", kiwify: "" },
     translations: {
       pt: { title: "A Sutil Arte de Ligar", description: "E-book digital: A Sutil Arte de Ligar. Consulte os detalhes do conteúdo e as informações de compra.", category: "Biblioteca digital" },
       en: { title: "A Sutil Arte de Ligar", description: "Digital e-book: A Sutil Arte de Ligar. See the title details and purchase information.", category: "Digital library" },
@@ -175,7 +175,7 @@ const productCatalog: Product[] = [
   },
   {
     id: "capa-a-arte-da-guerra-nicolau", title: "A Arte da Guerra - Nicolas", eyebrow: "Novo no catálogo", category: "Biblioteca digital",
-    description: "E-book digital: A Arte da Guerra - Nicolas. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "Confira no checkout", compareAt: "", access: "Acesso imediato", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Confira a apresentação do e-book", "Acesse o conteúdo pelo checkout Hotmart"], coverTone: "lavender", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/A-arte-da-guerra-Nicolau.jpg", checkout: { hotmart: "https://go.hotmart.com/L108440812A", kiwify: "" },
+    description: "E-book digital: A Arte da Guerra - Nicolas. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "R$ 29,90", compareAt: "", access: "Acesso imediato", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Confira a apresentação do e-book", "Acesse o conteúdo pelo checkout Hotmart"], coverTone: "lavender", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/A-arte-da-guerra-Nicolau.jpg", checkout: { hotmart: "https://go.hotmart.com/L108440812A", kiwify: "" },
     translations: {
       pt: { title: "A Arte da Guerra - Nicolas", description: "E-book digital: A Arte da Guerra - Nicolas. Consulte os detalhes do conteúdo e as informações de compra.", category: "Biblioteca digital" },
       en: { title: "A Arte da Guerra - Nicolas", description: "Digital e-book: A Arte da Guerra - Nicolas. See the title details and purchase information.", category: "Digital library" },
@@ -184,7 +184,7 @@ const productCatalog: Product[] = [
   },
   {
     id: "capa-a-arte-da-guerra-sun-tzu", title: "A Arte da Guerra", eyebrow: "Novo no catálogo", category: "Biblioteca digital",
-    description: "E-book digital: A Arte da Guerra. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "Confira no checkout", compareAt: "", access: "Acesso imediato", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Confira a apresentação do e-book", "Acesse o conteúdo pelo checkout Hotmart"], coverTone: "lime", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/A-arte-da-guerra-sun-tzu.jpg", checkout: { hotmart: "https://go.hotmart.com/G108487499O", kiwify: "" },
+    description: "E-book digital: A Arte da Guerra. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "R$ 29,90", compareAt: "", access: "Acesso imediato", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Confira a apresentação do e-book", "Acesse o conteúdo pelo checkout Hotmart"], coverTone: "lime", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/A-arte-da-guerra-sun-tzu.jpg", checkout: { hotmart: "https://go.hotmart.com/G108487499O", kiwify: "" },
     translations: {
       pt: { title: "A Arte da Guerra", description: "E-book digital: A Arte da Guerra. Consulte os detalhes do conteúdo e as informações de compra.", category: "Biblioteca digital" },
       en: { title: "A Arte da Guerra", description: "Digital e-book: A Arte da Guerra. See the title details and purchase information.", category: "Digital library" },
@@ -193,7 +193,7 @@ const productCatalog: Product[] = [
   },
   {
     id: "capa-a-triade-do-tempo", title: "A Tríade do Tempo", eyebrow: "Novo no catálogo", category: "Biblioteca digital",
-    description: "E-book digital: A Tríade do Tempo. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "Preço a definir", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "coral", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/A-tr%C3%ADade-do-tempo.jpg", checkout: { hotmart: "", kiwify: "" },
+    description: "E-book digital: A Tríade do Tempo. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "R$ 29,90", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "coral", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/A-tr%C3%ADade-do-tempo.jpg", checkout: { hotmart: "", kiwify: "" },
     translations: {
       pt: { title: "A Tríade do Tempo", description: "E-book digital: A Tríade do Tempo. Consulte os detalhes do conteúdo e as informações de compra.", category: "Biblioteca digital" },
       en: { title: "A Tríade do Tempo", description: "Digital e-book: A Tríade do Tempo. See the title details and purchase information.", category: "Digital library" },
@@ -202,7 +202,7 @@ const productCatalog: Product[] = [
   },
   {
     id: "capa-armadura-de-deus", title: "Armadura de Deus", eyebrow: "Novo no catálogo", category: "Biblioteca digital",
-    description: "E-book digital: Armadura de Deus. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "Preço a definir", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "lavender", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/Armadura-de-deus.jpg", checkout: { hotmart: "https://go.hotmart.com/H107959010L", kiwify: "" },
+    description: "E-book digital: Armadura de Deus. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "R$ 29,90", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "lavender", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/Armadura-de-deus.jpg", checkout: { hotmart: "https://go.hotmart.com/H107959010L", kiwify: "" },
     translations: {
       pt: { title: "Armadura de Deus", description: "E-book digital: Armadura de Deus. Consulte os detalhes do conteúdo e as informações de compra.", category: "Biblioteca digital" },
       en: { title: "Armadura de Deus", description: "Digital e-book: Armadura de Deus. See the title details and purchase information.", category: "Digital library" },
@@ -211,7 +211,7 @@ const productCatalog: Product[] = [
   },
   {
     id: "capa-as-7-leis-espirituais", title: "As 7 Leis Espirituais", eyebrow: "Novo no catálogo", category: "Biblioteca digital",
-    description: "E-book digital: As 7 Leis Espirituais. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "Preço a definir", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "lime", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/As-7-Leis-Espirituais.jpg", checkout: { hotmart: "", kiwify: "" },
+    description: "E-book digital: As 7 Leis Espirituais. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "R$ 29,90", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "lime", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/As-7-Leis-Espirituais.jpg", checkout: { hotmart: "", kiwify: "" },
     translations: {
       pt: { title: "As 7 Leis Espirituais", description: "E-book digital: As 7 Leis Espirituais. Consulte os detalhes do conteúdo e as informações de compra.", category: "Biblioteca digital" },
       en: { title: "As 7 Leis Espirituais", description: "Digital e-book: As 7 Leis Espirituais. See the title details and purchase information.", category: "Digital library" },
@@ -220,7 +220,7 @@ const productCatalog: Product[] = [
   },
   {
     id: "capa-foco", title: "Foco", eyebrow: "Novo no catálogo", category: "Biblioteca digital",
-    description: "E-book digital: Foco. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "Preço a definir", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "coral", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/Foco.jpg", checkout: { hotmart: "", kiwify: "" },
+    description: "E-book digital: Foco. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "R$ 29,90", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "coral", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/Foco.jpg", checkout: { hotmart: "", kiwify: "" },
     translations: {
       pt: { title: "Foco", description: "E-book digital: Foco. Consulte os detalhes do conteúdo e as informações de compra.", category: "Biblioteca digital" },
       en: { title: "Foco", description: "Digital e-book: Foco. See the title details and purchase information.", category: "Digital library" },
@@ -229,7 +229,7 @@ const productCatalog: Product[] = [
   },
   {
     id: "capa-lei-da-atracao", title: "Lei da Atração", eyebrow: "Novo no catálogo", category: "Biblioteca digital",
-    description: "E-book digital: Lei da Atração. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "Preço a definir", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "lavender", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/Lei-da-atra%C3%A7%C3%A3o.jpg", checkout: { hotmart: "", kiwify: "" },
+    description: "E-book digital: Lei da Atração. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "R$ 29,90", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "lavender", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/Lei-da-atra%C3%A7%C3%A3o.jpg", checkout: { hotmart: "", kiwify: "" },
     translations: {
       pt: { title: "Lei da Atração", description: "E-book digital: Lei da Atração. Consulte os detalhes do conteúdo e as informações de compra.", category: "Biblioteca digital" },
       en: { title: "Lei da Atração", description: "Digital e-book: Lei da Atração. See the title details and purchase information.", category: "Digital library" },
@@ -238,7 +238,7 @@ const productCatalog: Product[] = [
   },
   {
     id: "capa-mindset", title: "Mindset", eyebrow: "Novo no catálogo", category: "Biblioteca digital",
-    description: "E-book digital: Mindset. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "Preço a definir", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "lime", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/Mindset.jpg", checkout: { hotmart: "", kiwify: "" },
+    description: "E-book digital: Mindset. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "R$ 29,90", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "lime", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/Mindset.jpg", checkout: { hotmart: "", kiwify: "" },
     translations: {
       pt: { title: "Mindset", description: "E-book digital: Mindset. Consulte os detalhes do conteúdo e as informações de compra.", category: "Biblioteca digital" },
       en: { title: "Mindset", description: "Digital e-book: Mindset. See the title details and purchase information.", category: "Digital library" },
@@ -247,7 +247,7 @@ const productCatalog: Product[] = [
   },
   {
     id: "capa-nunca-pare-de-aprender", title: "Nunca Pare de Aprender", eyebrow: "Novo no catálogo", category: "Biblioteca digital",
-    description: "E-book digital: Nunca Pare de Aprender. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "Preço a definir", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "coral", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/Nunca-pare-de-aprender.jpg", checkout: { hotmart: "", kiwify: "" },
+    description: "E-book digital: Nunca Pare de Aprender. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "R$ 29,90", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "coral", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/Nunca-pare-de-aprender.jpg", checkout: { hotmart: "", kiwify: "" },
     translations: {
       pt: { title: "Nunca Pare de Aprender", description: "E-book digital: Nunca Pare de Aprender. Consulte os detalhes do conteúdo e as informações de compra.", category: "Biblioteca digital" },
       en: { title: "Nunca Pare de Aprender", description: "Digital e-book: Nunca Pare de Aprender. See the title details and purchase information.", category: "Digital library" },
@@ -256,7 +256,7 @@ const productCatalog: Product[] = [
   },
   {
     id: "capa-o-codigo-secreto", title: "O Código Secreto", eyebrow: "Novo no catálogo", category: "Biblioteca digital",
-    description: "E-book digital: O Código Secreto. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "Preço a definir", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "lavender", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/O-c%C3%B3digo-secreto.jpg", checkout: { hotmart: "", kiwify: "" },
+    description: "E-book digital: O Código Secreto. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "R$ 29,90", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "lavender", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/O-c%C3%B3digo-secreto.jpg", checkout: { hotmart: "", kiwify: "" },
     translations: {
       pt: { title: "O Código Secreto", description: "E-book digital: O Código Secreto. Consulte os detalhes do conteúdo e as informações de compra.", category: "Biblioteca digital" },
       en: { title: "O Código Secreto", description: "Digital e-book: O Código Secreto. See the title details and purchase information.", category: "Digital library" },
@@ -265,7 +265,7 @@ const productCatalog: Product[] = [
   },
   {
     id: "capa-os-pre-socrates", title: "Os Pré-Sócrates", eyebrow: "Novo no catálogo", category: "Biblioteca digital",
-    description: "E-book digital: Os Pré-Sócrates. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "Preço a definir", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "lime", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/Os-Pr%C3%A9-S%C3%B3crates.jpg", checkout: { hotmart: "", kiwify: "" },
+    description: "E-book digital: Os Pré-Sócrates. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "R$ 29,90", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "lime", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/Os-Pr%C3%A9-S%C3%B3crates.jpg", checkout: { hotmart: "", kiwify: "" },
     translations: {
       pt: { title: "Os Pré-Sócrates", description: "E-book digital: Os Pré-Sócrates. Consulte os detalhes do conteúdo e as informações de compra.", category: "Biblioteca digital" },
       en: { title: "Os Pré-Sócrates", description: "Digital e-book: Os Pré-Sócrates. See the title details and purchase information.", category: "Digital library" },
@@ -274,7 +274,7 @@ const productCatalog: Product[] = [
   },
   {
     id: "capa-voce-pode-curar-sua-vida", title: "Você Pode Curar Sua Vida", eyebrow: "Novo no catálogo", category: "Biblioteca digital",
-    description: "E-book digital: Você Pode Curar Sua Vida. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "Preço a definir", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "coral", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/Voc%C3%AA-pode-curar-sua-vida.jpg", checkout: { hotmart: "", kiwify: "" },
+    description: "E-book digital: Você Pode Curar Sua Vida. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "R$ 29,90", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "coral", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/Voc%C3%AA-pode-curar-sua-vida.jpg", checkout: { hotmart: "", kiwify: "" },
     translations: {
       pt: { title: "Você Pode Curar Sua Vida", description: "E-book digital: Você Pode Curar Sua Vida. Consulte os detalhes do conteúdo e as informações de compra.", category: "Biblioteca digital" },
       en: { title: "Você Pode Curar Sua Vida", description: "Digital e-book: Você Pode Curar Sua Vida. See the title details and purchase information.", category: "Digital library" },
@@ -283,7 +283,7 @@ const productCatalog: Product[] = [
   },
   {
     id: "capa-antimedo", title: "Antimedo", eyebrow: "Novo no catálogo", category: "Biblioteca digital",
-    description: "E-book digital: Antimedo. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "Preço a definir", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "lavender", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/antimedo.jpg", checkout: { hotmart: "https://go.hotmart.com/B107533955S", kiwify: "" },
+    description: "E-book digital: Antimedo. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "R$ 29,90", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "lavender", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/antimedo.jpg", checkout: { hotmart: "https://go.hotmart.com/B107533955S", kiwify: "" },
     translations: {
       pt: { title: "Antimedo", description: "E-book digital: Antimedo. Consulte os detalhes do conteúdo e as informações de compra.", category: "Biblioteca digital" },
       en: { title: "Antimedo", description: "Digital e-book: Antimedo. See the title details and purchase information.", category: "Digital library" },
@@ -292,7 +292,7 @@ const productCatalog: Product[] = [
   },
   {
     id: "capa-como-fazer-amigos-e-influenciar-pessoas", title: "Como Fazer Amigos e Influenciar Pessoas", eyebrow: "Novo no catálogo", category: "Biblioteca digital",
-    description: "E-book digital: Como Fazer Amigos e Influenciar Pessoas. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "Preço a definir", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "lime", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/como-fazer-amigos-e-influenciar.jpg", checkout: { hotmart: "", kiwify: "" },
+    description: "E-book digital: Como Fazer Amigos e Influenciar Pessoas. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "R$ 29,90", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "lime", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/como-fazer-amigos-e-influenciar.jpg", checkout: { hotmart: "", kiwify: "" },
     translations: {
       pt: { title: "Como Fazer Amigos e Influenciar Pessoas", description: "E-book digital: Como Fazer Amigos e Influenciar Pessoas. Consulte os detalhes do conteúdo e as informações de compra.", category: "Biblioteca digital" },
       en: { title: "Como Fazer Amigos e Influenciar Pessoas", description: "Digital e-book: Como Fazer Amigos e Influenciar Pessoas. See the title details and purchase information.", category: "Digital library" },
@@ -301,7 +301,7 @@ const productCatalog: Product[] = [
   },
   {
     id: "capa-forcas-para-recomecar", title: "Forças para Recomeçar", eyebrow: "Novo no catálogo", category: "Biblioteca digital",
-    description: "E-book digital: Forças para Recomeçar. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "Preço a definir", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "coral", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/forcas-para-recomecar.jpg", checkout: { hotmart: "", kiwify: "" },
+    description: "E-book digital: Forças para Recomeçar. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "R$ 29,90", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "coral", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/forcas-para-recomecar.jpg", checkout: { hotmart: "", kiwify: "" },
     translations: {
       pt: { title: "Forças para Recomeçar", description: "E-book digital: Forças para Recomeçar. Consulte os detalhes do conteúdo e as informações de compra.", category: "Biblioteca digital" },
       en: { title: "Forças para Recomeçar", description: "Digital e-book: Forças para Recomeçar. See the title details and purchase information.", category: "Digital library" },
@@ -310,7 +310,7 @@ const productCatalog: Product[] = [
   },
   {
     id: "capa-lideranca-com-proposito", title: "Liderança com Propósito", eyebrow: "Novo no catálogo", category: "Biblioteca digital",
-    description: "E-book digital: Liderança com Propósito. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "Preço a definir", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "lavender", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/lideran%C3%A7a-com-prop%C3%B3sito.jpg", checkout: { hotmart: "", kiwify: "" },
+    description: "E-book digital: Liderança com Propósito. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "R$ 29,90", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "lavender", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/lideran%C3%A7a-com-prop%C3%B3sito.jpg", checkout: { hotmart: "", kiwify: "" },
     translations: {
       pt: { title: "Liderança com Propósito", description: "E-book digital: Liderança com Propósito. Consulte os detalhes do conteúdo e as informações de compra.", category: "Biblioteca digital" },
       en: { title: "Liderança com Propósito", description: "Digital e-book: Liderança com Propósito. See the title details and purchase information.", category: "Digital library" },
@@ -319,7 +319,7 @@ const productCatalog: Product[] = [
   },
   {
     id: "capa-limite-zero", title: "Limite Zero", eyebrow: "Novo no catálogo", category: "Biblioteca digital",
-    description: "E-book digital: Limite Zero. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "Preço a definir", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "lime", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/limite-zero.jpg", checkout: { hotmart: "", kiwify: "" },
+    description: "E-book digital: Limite Zero. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "R$ 29,90", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "lime", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/limite-zero.jpg", checkout: { hotmart: "", kiwify: "" },
     translations: {
       pt: { title: "Limite Zero", description: "E-book digital: Limite Zero. Consulte os detalhes do conteúdo e as informações de compra.", category: "Biblioteca digital" },
       en: { title: "Limite Zero", description: "Digital e-book: Limite Zero. See the title details and purchase information.", category: "Digital library" },
@@ -333,7 +333,7 @@ const productCatalog: Product[] = [
     category: "Biblioteca digital",
     description: "E-book digital: A Paz do Diabo. Consulte a apresentação do título e as informações de compra.",
     promise: "Uma nova leitura para sua biblioteca.",
-    price: "Confira no checkout",
+    price: "R$ 29,90",
     compareAt: "",
     access: "Acesso pelo checkout Hotmart",
     pages: "Formato digital",
@@ -351,7 +351,7 @@ const productCatalog: Product[] = [
   },
   {
     id: "capa-mais-esperto-que-o-diabo", title: "Mais Esperto que o Diabo", eyebrow: "Novo no catálogo", category: "Biblioteca digital",
-    description: "E-book digital: Mais Esperto que o Diabo. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "Preço a definir", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "coral", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/mais-esperto-que-o-diabo.jpg", checkout: { hotmart: "", kiwify: "" },
+    description: "E-book digital: Mais Esperto que o Diabo. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "R$ 29,90", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "coral", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/mais-esperto-que-o-diabo.jpg", checkout: { hotmart: "", kiwify: "" },
     translations: {
       pt: { title: "Mais Esperto que o Diabo", description: "E-book digital: Mais Esperto que o Diabo. Consulte os detalhes do conteúdo e as informações de compra.", category: "Biblioteca digital" },
       en: { title: "Mais Esperto que o Diabo", description: "Digital e-book: Mais Esperto que o Diabo. See the title details and purchase information.", category: "Digital library" },
@@ -360,7 +360,7 @@ const productCatalog: Product[] = [
   },
   {
     id: "capa-mentes-brilhantes", title: "Mentes Brilhantes", eyebrow: "Novo no catálogo", category: "Biblioteca digital",
-    description: "E-book digital: Mentes Brilhantes. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "Preço a definir", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "lavender", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/mentes-brilhantes.jpg", checkout: { hotmart: "", kiwify: "" },
+    description: "E-book digital: Mentes Brilhantes. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "R$ 29,90", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "lavender", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/mentes-brilhantes.jpg", checkout: { hotmart: "", kiwify: "" },
     translations: {
       pt: { title: "Mentes Brilhantes", description: "E-book digital: Mentes Brilhantes. Consulte os detalhes do conteúdo e as informações de compra.", category: "Biblioteca digital" },
       en: { title: "Mentes Brilhantes", description: "Digital e-book: Mentes Brilhantes. See the title details and purchase information.", category: "Digital library" },
@@ -369,7 +369,7 @@ const productCatalog: Product[] = [
   },
   {
     id: "capa-o-poder-da-oracao", title: "O Poder da Oração", eyebrow: "Novo no catálogo", category: "Biblioteca digital",
-    description: "E-book digital: O Poder da Oração. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "Preço a definir", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "lime", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/o-poder-da-ora%C3%A7%C3%A3o.jpg", checkout: { hotmart: "", kiwify: "" },
+    description: "E-book digital: O Poder da Oração. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "R$ 29,90", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "lime", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/o-poder-da-ora%C3%A7%C3%A3o.jpg", checkout: { hotmart: "", kiwify: "" },
     translations: {
       pt: { title: "O Poder da Oração", description: "E-book digital: O Poder da Oração. Consulte os detalhes do conteúdo e as informações de compra.", category: "Biblioteca digital" },
       en: { title: "O Poder da Oração", description: "Digital e-book: O Poder da Oração. See the title details and purchase information.", category: "Digital library" },
@@ -378,7 +378,7 @@ const productCatalog: Product[] = [
   },
   {
     id: "capa-os-5-principios", title: "Os 5 Princípios", eyebrow: "Novo no catálogo", category: "Biblioteca digital",
-    description: "E-book digital: Os 5 Princípios. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "Preço a definir", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "coral", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/os%205%20Princ%C3%ADpios.jpg", checkout: { hotmart: "", kiwify: "" },
+    description: "E-book digital: Os 5 Princípios. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "R$ 29,90", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "coral", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/os%205%20Princ%C3%ADpios.jpg", checkout: { hotmart: "", kiwify: "" },
     translations: {
       pt: { title: "Os 5 Princípios", description: "E-book digital: Os 5 Princípios. Consulte os detalhes do conteúdo e as informações de compra.", category: "Biblioteca digital" },
       en: { title: "Os 5 Princípios", description: "Digital e-book: Os 5 Princípios. See the title details and purchase information.", category: "Digital library" },
@@ -387,7 +387,7 @@ const productCatalog: Product[] = [
   },
   {
     id: "capa-parabolas-de-jesus", title: "Parábolas de Jesus", eyebrow: "Novo no catálogo", category: "Biblioteca digital",
-    description: "E-book digital: Parábolas de Jesus. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "Preço a definir", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "lavender", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/par%C3%A1bolas-de-Jesus.jpg", checkout: { hotmart: "", kiwify: "" },
+    description: "E-book digital: Parábolas de Jesus. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "R$ 29,90", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "lavender", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/par%C3%A1bolas-de-Jesus.jpg", checkout: { hotmart: "", kiwify: "" },
     translations: {
       pt: { title: "Parábolas de Jesus", description: "E-book digital: Parábolas de Jesus. Consulte os detalhes do conteúdo e as informações de compra.", category: "Biblioteca digital" },
       en: { title: "Parábolas de Jesus", description: "Digital e-book: Parábolas de Jesus. See the title details and purchase information.", category: "Digital library" },
@@ -396,7 +396,7 @@ const productCatalog: Product[] = [
   },
   {
     id: "capa-pnl", title: "PNL", eyebrow: "Novo no catálogo", category: "Biblioteca digital",
-    description: "E-book digital: PNL. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "Preço a definir", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "lime", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/pnl-cover-q70.jpg", checkout: { hotmart: "", kiwify: "" },
+    description: "E-book digital: PNL. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "R$ 29,90", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "lime", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/pnl-cover-q70.jpg", checkout: { hotmart: "", kiwify: "" },
     translations: {
       pt: { title: "PNL", description: "E-book digital: PNL. Consulte os detalhes do conteúdo e as informações de compra.", category: "Biblioteca digital" },
       en: { title: "PNL", description: "Digital e-book: PNL. See the title details and purchase information.", category: "Digital library" },
@@ -405,7 +405,7 @@ const productCatalog: Product[] = [
   },
   {
     id: "capa-por-que-fazemos-o-que-fazemos", title: "Por Que Fazemos o Que Fazemos", eyebrow: "Novo no catálogo", category: "Biblioteca digital",
-    description: "E-book digital: Por Que Fazemos o Que Fazemos. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "Preço a definir", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "coral", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/porque%20fazemos%20o%20que%20fazemos.jpg", checkout: { hotmart: "", kiwify: "" },
+    description: "E-book digital: Por Que Fazemos o Que Fazemos. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "R$ 29,90", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "coral", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/porque%20fazemos%20o%20que%20fazemos.jpg", checkout: { hotmart: "", kiwify: "" },
     translations: {
       pt: { title: "Por Que Fazemos o Que Fazemos", description: "E-book digital: Por Que Fazemos o Que Fazemos. Consulte os detalhes do conteúdo e as informações de compra.", category: "Biblioteca digital" },
       en: { title: "Por Que Fazemos o Que Fazemos", description: "Digital e-book: Por Que Fazemos o Que Fazemos. See the title details and purchase information.", category: "Digital library" },
@@ -414,7 +414,7 @@ const productCatalog: Product[] = [
   },
   {
     id: "capa-saia-do-caixao", title: "Saia do Caixão", eyebrow: "Novo no catálogo", category: "Biblioteca digital",
-    description: "E-book digital: Saia do Caixão. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "Preço a definir", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "lavender", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/sai-do-caixao.jpg", checkout: { hotmart: "", kiwify: "" },
+    description: "E-book digital: Saia do Caixão. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "R$ 29,90", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "lavender", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/sai-do-caixao.jpg", checkout: { hotmart: "", kiwify: "" },
     translations: {
       pt: { title: "Saia do Caixão", description: "E-book digital: Saia do Caixão. Consulte os detalhes do conteúdo e as informações de compra.", category: "Biblioteca digital" },
       en: { title: "Saia do Caixão", description: "Digital e-book: Saia do Caixão. See the title details and purchase information.", category: "Digital library" },
@@ -423,7 +423,7 @@ const productCatalog: Product[] = [
   },
   {
     id: "capa-salmos", title: "Salmos", eyebrow: "Novo no catálogo", category: "Biblioteca digital",
-    description: "E-book digital: Salmos. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "Preço a definir", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "lime", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/salmos-capa.jpg", checkout: { hotmart: "", kiwify: "" },
+    description: "E-book digital: Salmos. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "R$ 29,90", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "lime", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/salmos-capa.jpg", checkout: { hotmart: "", kiwify: "" },
     translations: {
       pt: { title: "Salmos", description: "E-book digital: Salmos. Consulte os detalhes do conteúdo e as informações de compra.", category: "Biblioteca digital" },
       en: { title: "Salmos", description: "Digital e-book: Salmos. See the title details and purchase information.", category: "Digital library" },
@@ -432,7 +432,7 @@ const productCatalog: Product[] = [
   },
   {
     id: "capa-viver-em-paz-para-morrer-em-paz", title: "Viver em Paz para Morrer em Paz", eyebrow: "Novo no catálogo", category: "Biblioteca digital",
-    description: "E-book digital: Viver em Paz para Morrer em Paz. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "Preço a definir", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "coral", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/viver-em-paz-para-morrer-em-paz.jpg", checkout: { hotmart: "", kiwify: "" },
+    description: "E-book digital: Viver em Paz para Morrer em Paz. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "R$ 29,90", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "coral", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/viver-em-paz-para-morrer-em-paz.jpg", checkout: { hotmart: "", kiwify: "" },
     translations: {
       pt: { title: "Viver em Paz para Morrer em Paz", description: "E-book digital: Viver em Paz para Morrer em Paz. Consulte os detalhes do conteúdo e as informações de compra.", category: "Biblioteca digital" },
       en: { title: "Viver em Paz para Morrer em Paz", description: "Digital e-book: Viver em Paz para Morrer em Paz. See the title details and purchase information.", category: "Digital library" },
@@ -442,7 +442,7 @@ const productCatalog: Product[] = [
 
   {
     id: "capa-devocional", title: "Devocional", eyebrow: "Novo no catálogo", category: "Biblioteca digital",
-    description: "E-book digital: Devocional. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "Confira no checkout", compareAt: "", access: "Acesso pelo checkout Hotmart", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Conheça a proposta do e-book", "Acesse a compra pela Hotmart"], coverTone: "coral", checkout: { hotmart: "https://go.hotmart.com/V107767990Y", kiwify: "" },
+    description: "E-book digital: Devocional. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "R$ 29,90", compareAt: "", access: "Acesso pelo checkout Hotmart", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Conheça a proposta do e-book", "Acesse a compra pela Hotmart"], coverTone: "coral", checkout: { hotmart: "https://go.hotmart.com/V107767990Y", kiwify: "" },
     translations: {
       pt: { title: "Devocional", description: "E-book digital: Devocional. Consulte os detalhes do conteúdo e as informações de compra.", category: "Biblioteca digital" },
       en: { title: "Devocional", description: "Digital e-book: Devocional. See the title details and purchase information.", category: "Digital library" },
@@ -451,7 +451,7 @@ const productCatalog: Product[] = [
   },
   {
     id: "capa-detox-perfeito", title: "Detox Perfeito", eyebrow: "Novo no catálogo", category: "Biblioteca digital",
-    description: "E-book digital: Detox Perfeito. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "Confira no checkout", compareAt: "", access: "Acesso pelo checkout Hotmart", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Conheça a proposta do e-book", "Acesse a compra pela Hotmart"], coverTone: "lime", checkout: { hotmart: "https://go.hotmart.com/K106566519N", kiwify: "" },
+    description: "E-book digital: Detox Perfeito. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "R$ 29,90", compareAt: "", access: "Acesso pelo checkout Hotmart", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Conheça a proposta do e-book", "Acesse a compra pela Hotmart"], coverTone: "lime", checkout: { hotmart: "https://go.hotmart.com/K106566519N", kiwify: "" },
     translations: {
       pt: { title: "Detox Perfeito", description: "E-book digital: Detox Perfeito. Consulte os detalhes do conteúdo e as informações de compra.", category: "Biblioteca digital" },
       en: { title: "Detox Perfeito", description: "Digital e-book: Detox Perfeito. See the title details and purchase information.", category: "Digital library" },
