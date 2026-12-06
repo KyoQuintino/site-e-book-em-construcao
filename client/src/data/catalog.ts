@@ -157,7 +157,7 @@ const productCatalog: Product[] = [
   },
   {
     id: "capa-a-biblia-que-voce-nao-leu", title: "A Bíblia que Você Não Leu", eyebrow: "Novo no catálogo", category: "Biblioteca digital",
-    description: "E-book digital: A Bíblia que Você Não Leu. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "Preço a definir", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "lime", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/A-Biblia-que-voce-nao-leu.jpg", checkout: { hotmart: "", kiwify: "" },
+    description: "E-book digital: A Bíblia que Você Não Leu. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "Preço a definir", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "lime", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/A-Biblia-que-voce-nao-leu.jpg", checkout: { hotmart: "https://go.hotmart.com/U107490929E", kiwify: "" },
     translations: {
       pt: { title: "A Bíblia que Você Não Leu", description: "E-book digital: A Bíblia que Você Não Leu. Consulte os detalhes do conteúdo e as informações de compra.", category: "Biblioteca digital" },
       en: { title: "A Bíblia que Você Não Leu", description: "Digital e-book: A Bíblia que Você Não Leu. See the title details and purchase information.", category: "Digital library" },
@@ -202,7 +202,7 @@ const productCatalog: Product[] = [
   },
   {
     id: "capa-armadura-de-deus", title: "Armadura de Deus", eyebrow: "Novo no catálogo", category: "Biblioteca digital",
-    description: "E-book digital: Armadura de Deus. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "Preço a definir", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "lavender", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/Armadura-de-deus.jpg", checkout: { hotmart: "", kiwify: "" },
+    description: "E-book digital: Armadura de Deus. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "Preço a definir", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "lavender", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/Armadura-de-deus.jpg", checkout: { hotmart: "https://go.hotmart.com/H107959010L", kiwify: "" },
     translations: {
       pt: { title: "Armadura de Deus", description: "E-book digital: Armadura de Deus. Consulte os detalhes do conteúdo e as informações de compra.", category: "Biblioteca digital" },
       en: { title: "Armadura de Deus", description: "Digital e-book: Armadura de Deus. See the title details and purchase information.", category: "Digital library" },
@@ -283,7 +283,7 @@ const productCatalog: Product[] = [
   },
   {
     id: "capa-antimedo", title: "Antimedo", eyebrow: "Novo no catálogo", category: "Biblioteca digital",
-    description: "E-book digital: Antimedo. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "Preço a definir", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "lavender", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/antimedo.jpg", checkout: { hotmart: "", kiwify: "" },
+    description: "E-book digital: Antimedo. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "Preço a definir", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "lavender", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/antimedo.jpg", checkout: { hotmart: "https://go.hotmart.com/B107533955S", kiwify: "" },
     translations: {
       pt: { title: "Antimedo", description: "E-book digital: Antimedo. Consulte os detalhes do conteúdo e as informações de compra.", category: "Biblioteca digital" },
       en: { title: "Antimedo", description: "Digital e-book: Antimedo. See the title details and purchase information.", category: "Digital library" },
