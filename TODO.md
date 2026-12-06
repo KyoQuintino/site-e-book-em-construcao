@@ -24,4 +24,4 @@
 
 ## Qualidade e entrega
 - [x] Diagnósticos TypeScript, build, servidor de desenvolvimento e rotas principais foram verificados; `/api/health`, `/manus-routes.json` e `/manifest.webmanifest` respondem com sucesso no preview.
-- [ ] Checkpoint final no repositório canônico ainda precisa ser salvo antes da entrega.
+- [x] Checkpoint final salvo no repositório canônico na branch `main` com o SHA `66aaa07175dafc04c1fbe25dd389fc21b5212e0a`.
