@@ -442,7 +442,7 @@ const productCatalog: Product[] = [
 ];
 
 // Ordena o catálogo pelo título em português, sem alterar capas, descrições ou checkouts.
-export const products: Product[] = [...productCatalog].sort((a, b) =>
+export const products: Product[] = productCatalog.filter((product) => product.id !== "conteudo-que-conecta").sort((a, b) =>
   a.title.localeCompare(b.title, "pt-BR", { sensitivity: "base", numeric: true })
 );
 
