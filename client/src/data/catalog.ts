@@ -109,7 +109,7 @@ const productCatalog: Product[] = [
       en: { title: "Intentional Routine", description: "Small adjustments for more possible, consistent days.", category: "Life design" },
       es: { title: "Rutina con Intención", description: "Pequeños ajustes para construir días más posibles.", category: "Vida práctica" },
     },
-  },,
+  },
   {
     id: "capa-10-sucos", title: "10 Sucos", eyebrow: "Novo no catálogo", category: "Biblioteca digital",
     description: "E-book digital: 10 Sucos. Consulte os detalhes do conteúdo e as informações de compra.", promise: "Uma nova leitura para sua biblioteca.", price: "Preço a definir", compareAt: "", access: "Compra em breve", pages: "Formato digital", bonus: "A definir", audience: "Consulte a apresentação deste título.", objections: [], benefits: ["Consulte os detalhes do e-book", "Preço e checkout serão informados em breve"], coverTone: "coral", image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/main/10%20Sucos.jpg", checkout: { hotmart: "https://go.hotmart.com/F107560667W", kiwify: "" },
