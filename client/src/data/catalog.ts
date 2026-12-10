@@ -50,12 +50,12 @@ const productCatalog: Product[] = [
     benefits: ["Passo a passo simples para ensinar a orar", "Atividades que aproximam pais e filhos", "Orações adaptadas para cada fase da infância"],
     featured: true,
     coverTone: "coral",
-    image: "/manus-storage/public/async-images/V5e93BI46kVSfKTOxWL2I8/image-4.webp",
-    heroImage: "/manus-storage/public/async-images/V5e93BI46kVSfKTOxWL2I8/image-1.webp",
+    image: "/assets/catalog/image-4.webp",
+    heroImage: "/assets/catalog/image-1.webp",
     gallery: [
-      "/manus-storage/public/async-images/V5e93BI46kVSfKTOxWL2I8/image-2.webp",
-      "/manus-storage/public/async-images/V5e93BI46kVSfKTOxWL2I8/image-3.webp",
-      "/manus-storage/public/async-images/V5e93BI46kVSfKTOxWL2I8/image-5.webp",
+      "/assets/catalog/image-2.webp",
+      "/assets/catalog/image-3.webp",
+      "/assets/catalog/image-5.webp",
     ],
     checkout: { hotmart: "https://go.hotmart.com/P107153571O", kiwify: "https://pay.kiwify.com.br/SEU-LINK-ENSINANDO-A-ORAR" },
     translations: {
@@ -80,6 +80,7 @@ const productCatalog: Product[] = [
     objections: ["Não sou bom em escrever.", "Meu nicho é muito específico.", "Não quero parecer vendedor demais."],
     benefits: ["Encontre um ângulo forte em minutos", "Escreva chamadas sem soar genérico", "Conecte conteúdo, oferta e confiança"],
     coverTone: "lavender",
+    image: "/assets/catalog/image-2.webp",
     checkout: { hotmart: "https://pay.hotmart.com/SEU-LINK-CONTEUDO", kiwify: "https://pay.kiwify.com.br/SEU-LINK-CONTEUDO" },
     translations: {
       pt: { title: "Conteúdo que Conecta", description: "Um mapa de mensagens para criar conteúdo mais claro e humano.", category: "Marketing" },
@@ -103,6 +104,7 @@ const productCatalog: Product[] = [
     objections: ["Minha rotina é imprevisível.", "Tenho dificuldade em manter hábitos.", "Não quero seguir uma fórmula rígida."],
     benefits: ["Desenhe uma rotina que caiba na vida real", "Reduza decisões repetidas", "Crie lembretes que fazem sentido"],
     coverTone: "lime",
+    image: "/assets/catalog/image-3.webp",
     checkout: { hotmart: "https://pay.hotmart.com/SEU-LINK-ROTINA", kiwify: "https://pay.kiwify.com.br/SEU-LINK-ROTINA" },
     translations: {
       pt: { title: "Rotina com Intenção", description: "Pequenos ajustes para construir dias mais possíveis.", category: "Vida prática" },
@@ -486,13 +488,13 @@ export const products: Product[] = productCatalog.filter((product) => product.id
 );
 
 export const copy: Record<Locale, {
-  nav: { home: string; shop: string; about: string; contact: string; account: string; library: string };
+  nav: { home: string; shop: string; about: string; contact: string; vitrine: string; videos: string; testimonials: string; account: string; library: string };
   heroKicker: string; heroTitle: string; heroBody: string; explore: string; howItWorks: string;
   featured: string; viewAll: string; why: string; whyBody: string; benefitOne: string; benefitTwo: string; benefitThree: string;
   offerLabel: string; buyNow: string; details: string; footerLine: string; searchPlaceholder: string;
 }> = {
   pt: {
-    nav: { home: "Início", shop: "Catálogo", about: "Sobre", contact: "Contato", account: "Minha conta", library: "Minha biblioteca" },
+    nav: { home: "Início", shop: "Catálogo", about: "Sobre", contact: "Contato", vitrine: "Vitrine", videos: "Vídeos", testimonials: "Depoimentos", account: "Minha conta", library: "Minha biblioteca" },
     heroKicker: "E-books para uma vida em movimento",
     heroTitle: "A leitura certa muda o próximo passo.",
     heroBody: "Ideias práticas, linguagem humana e ferramentas que cabem na sua rotina. Escolha um e-book e comece hoje.",
@@ -503,11 +505,11 @@ export const copy: Record<Locale, {
     offerLabel: "Oferta especial", buyNow: "Comprar agora", details: "Ver detalhes", footerLine: "E-books para pensar melhor e fazer acontecer.", searchPlaceholder: "Buscar por tema, título...",
   },
   en: {
-    nav: { home: "Home", shop: "Catalog", about: "About", contact: "Contact", account: "My account", library: "My library" },
+    nav: { home: "Home", shop: "Catalog", about: "About", contact: "Contact", vitrine: "Showcase", videos: "Videos", testimonials: "Testimonials", account: "My account", library: "My library" },
     heroKicker: "E-books for life in motion", heroTitle: "The right read changes your next move.", heroBody: "Practical ideas, human language and tools that fit your real routine. Pick a title and start today.", explore: "Explore catalog", howItWorks: "How it works", featured: "Featured offer", viewAll: "See all e-books", why: "Learning can feel lighter.", whyBody: "Every title is made to move an idea from intention into one possible next action.", benefitOne: "Straightforward reading", benefitTwo: "Immediate application", benefitThree: "Access with no deadline", offerLabel: "Special offer", buyNow: "Buy now", details: "See details", footerLine: "E-books to think better and make things happen.", searchPlaceholder: "Search by topic, title...",
   },
   es: {
-    nav: { home: "Inicio", shop: "Catálogo", about: "Sobre nosotros", contact: "Contacto", account: "Mi cuenta", library: "Mi biblioteca" },
+    nav: { home: "Inicio", shop: "Catálogo", about: "Sobre nosotros", contact: "Contacto", vitrine: "Vitrina", videos: "Videos", testimonials: "Testimonios", account: "Mi cuenta", library: "Mi biblioteca" },
     heroKicker: "E-books para una vida en movimiento", heroTitle: "La lectura correcta cambia tu próximo paso.", heroBody: "Ideas prácticas, lenguaje humano y herramientas que caben en tu rutina. Elige un e-book y empieza hoy.", explore: "Explorar catálogo", howItWorks: "Cómo funciona", featured: "Oferta destacada", viewAll: "Ver todos los e-books", why: "Aprender puede ser más ligero.", whyBody: "Cada título lleva una idea desde la intención hacia una próxima acción posible.", benefitOne: "Lectura directa", benefitTwo: "Aplicación inmediata", benefitThree: "Acceso sin plazo", offerLabel: "Oferta especial", buyNow: "Comprar ahora", details: "Ver detalles", footerLine: "E-books para pensar mejor y hacer que suceda.", searchPlaceholder: "Buscar por tema, título...",
   },
 };

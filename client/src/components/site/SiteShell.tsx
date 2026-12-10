@@ -26,6 +26,9 @@ export function SiteHeader({ locale, onLocaleChange }: { locale: Locale; onLocal
   const links = [
     { href: "/", label: t.nav.home },
     { href: "/shop", label: t.nav.shop },
+    { href: "/vitrine", label: t.nav.vitrine },
+    { href: "/videos", label: t.nav.videos },
+    { href: "/depoimentos", label: t.nav.testimonials },
     { href: "/about", label: t.nav.about },
     { href: "/contact", label: t.nav.contact },
   ];
@@ -59,7 +62,7 @@ export function SiteFooter({ locale }: { locale: Locale }) {
   return <footer className="site-footer">
     <div className="container footer-grid">
       <div className="footer-intro"><BrandMark /><p>{t.footerLine}</p><span className="footer-placeholder">{business.city} · {business.supportEmail}</span></div>
-      <div><p className="footer-label">Explorar</p><Link href="/shop">{t.nav.shop}</Link><Link href="/about">{t.nav.about}</Link><Link href="/contact">{t.nav.contact}</Link></div>
+      <div><p className="footer-label">Explorar</p><Link href="/shop">{t.nav.shop}</Link><Link href="/vitrine">{t.nav.vitrine}</Link><Link href="/videos">{t.nav.videos}</Link><Link href="/depoimentos">{t.nav.testimonials}</Link><Link href="/about">{t.nav.about}</Link><Link href="/contact">{t.nav.contact}</Link></div>
       <div><p className="footer-label">Sua jornada</p><Link href="/account">{t.nav.account}</Link><Link href="/library">{t.nav.library}</Link><a href={business.instagram.startsWith("http") ? business.instagram : "#"}>{business.instagram}</a></div>
       <div><p className="footer-label">Legal</p><Link href="/privacy">Política de privacidade</Link><Link href="/terms">Termos de uso</Link><span className="footer-note">Links de pagamento serão atualizados com os seus canais oficiais.</span></div>
     </div>
