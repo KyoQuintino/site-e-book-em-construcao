@@ -8,4 +8,51 @@ export function AccountPage() { return <PrivateShell eyebrow="Área do cliente" 
 
 export function LibraryPage() { const { locale } = useLocale(); return <PrivateShell eyebrow="Área do cliente / biblioteca" title="Minha biblioteca"><div className="library-toolbar"><div><p>Seus títulos digitais, sempre por perto.</p></div><span className="library-count">0 acessos</span></div><div className="library-empty"><div className="library-empty__pattern"><LockKeyhole size={28} /></div><span className="eyebrow">Sua biblioteca está esperando</span><h2>Leia no seu ritmo.</h2><p>Assim que uma compra for confirmada, o e-book aparecerá aqui com acesso protegido e pronto para abrir.</p><Link href="/shop" className="button button--coral">Encontrar uma leitura <ArrowRight size={17} /></Link></div><div className="library-suggestion"><div><span className="eyebrow">Talvez você goste</span><h3>Comece pelo Método Foco Leve</h3><p>Uma leitura curta para transformar intenção em uma semana mais leve.</p></div><Link href="/shop?product=metodo-foco" className="button button--navy">Ver oferta <ArrowRight size={16} /></Link></div></PrivateShell>; }
 
-export function AdminPage() { const { locale } = useLocale(); return <PrivateShell eyebrow="Administração" title="Central de controle"><div className="admin-banner"><div><span className="eyebrow eyebrow--light">Modo de edição</span><h2>Deixe a vitrine com a sua voz.</h2><p>Os campos abaixo são pontos de configuração para os dados reais do negócio.</p></div><Settings2 size={42} /></div><div className="admin-stats"><div><span>Produtos ativos</span><strong>{products.length}</strong><small>editáveis no catálogo</small></div><div><span>Checkouts</span><strong>2</strong><small>Hotmart + Kiwify</small></div><div><span>Idiomas</span><strong>03</strong><small>PT / EN / ES</small></div></div><div className="admin-table-wrap"><div className="dashboard-section-heading"><div><span className="eyebrow">Catálogo</span><h2>Produtos e ofertas</h2></div><button type="button" className="button button--navy">Adicionar e-book <ArrowRight size={16} /></button></div><div className="admin-table">{products.map((product) => <div className="admin-row" key={product.id}><div className={`admin-thumb admin-thumb--${product.coverTone}`}><BookOpen size={16} /></div><div className="admin-product"><strong>{product.title}</strong><span>{product.category} · {product.price}</span></div><span className="status-dot"><i /> Publicado</span><button type="button" className="icon-button" aria-label={`Editar ${product.title}`}><Settings2 size={17} /></button></div>)}</div></div><div className="admin-note"><Download size={18} /><p><strong>Próxima configuração:</strong> conecte o painel aos links oficiais, uploads de capas e banco de dados para salvar alterações em produção.</p></div></PrivateShell>; }
+export function AdminPage() {
+  const categoryCount = new Set(products.map((product) => product.category)).size;
+  return (
+    <PrivateShell eyebrow="Administração" title="Painel administrativo" adminOnly>
+      <div className="admin-banner">
+        <div>
+          <span className="eyebrow eyebrow--light">DigitalQuintino · gestão</span>
+          <h2>Controle sua operação em um só lugar.</h2>
+          <p>Acompanhe o catálogo e acesse rapidamente os arquivos de gestão do site.</p>
+        </div>
+        <Settings2 size={42} />
+      </div>
+      <div className="admin-stats">
+        <div><span>E-books no catálogo</span><strong>{products.length}</strong><small>títulos cadastrados</small></div>
+        <div><span>Categorias</span><strong>{categoryCount}</strong><small>no catálogo atual</small></div>
+        <div><span>Idiomas</span><strong>03</strong><small>Português · English · Español</small></div>
+      </div>
+      <div className="admin-table-wrap">
+        <div className="dashboard-section-heading">
+          <div><span className="eyebrow">Produtos</span><h2>Catálogo publicado</h2></div>
+          <a className="button button--navy" href="https://github.com/KyoQuintino/site-e-book-em-construcao/blob/main/client/src/data/catalog.ts" target="_blank" rel="noreferrer">Editar catálogo <ArrowRight size={16} /></a>
+        </div>
+        <div className="admin-table">
+          {products.map((product) => (
+            <div className="admin-row" key={product.id}>
+              <div className={`admin-thumb admin-thumb--${product.coverTone}`}><BookOpen size={16} /></div>
+              <div className="admin-product"><strong>{product.title}</strong><span>{product.category} · {product.price}</span></div>
+              <span className="status-dot"><i /> No catálogo</span>
+              <a className="icon-button" href="https://github.com/KyoQuintino/site-e-book-em-construcao/blob/main/client/src/data/catalog.ts" target="_blank" rel="noreferrer" aria-label={`Abrir arquivo para editar ${product.title}`}><Settings2 size={17} /></a>
+            </div>
+          ))}
+        </div>
+      </div>
+      <div className="admin-note">
+        <Download size={18} />
+        <p><strong>Atalhos de gestão:</strong> use o catálogo para revisar títulos, preços, capas e checkouts. As alterações feitas no código serão publicadas após o deploy do projeto.</p>
+      </div>
+      <div className="admin-table-wrap">
+        <div className="dashboard-section-heading"><div><span className="eyebrow">Projeto</span><h2>Manutenção do site</h2></div></div>
+        <div className="admin-row">
+          <div className="admin-thumb admin-thumb--lavender"><Settings2 size={17} /></div>
+          <div className="admin-product"><strong>Repositório do site</strong><span>Código-fonte, histórico e configurações de publicação</span></div>
+          <a className="text-link" href="https://github.com/KyoQuintino/site-e-book-em-construcao" target="_blank" rel="noreferrer">Abrir GitHub <ArrowRight size={15} /></a>
+        </div>
+      </div>
+    </PrivateShell>
+  );
+}
