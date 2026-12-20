@@ -1,13 +1,15 @@
 import { ArrowDownRight, ArrowRight, Check, CirclePlay, Quote, Sparkles } from "lucide-react";
 import { Link } from "wouter";
 import { useLocale } from "@/contexts/LocaleContext";
-import { business, copy, products } from "@/data/catalog";
+import { business, copy } from "@/data/catalog";
+import { useCatalogProducts } from "@/hooks/useCatalogProducts";
 import { BenefitsStrip, ProductCard, ProductOffer } from "@/components/site/ProductCard";
 
 export default function Home() {
+  const { products } = useCatalogProducts();
   const { locale } = useLocale();
   const t = copy[locale];
-  const featured = products[0];
+  const featured = products.find((product) => product.featured) ?? products[0];
   return <>
     <section className="hero-section"><div className="container hero-grid"><div className="hero-copy"><span className="eyebrow eyebrow--with-mark"><span className="eyebrow-mark"><Sparkles size={13} /></span>{t.heroKicker}</span><h1>{t.heroTitle}</h1><p>{t.heroBody}</p><div className="hero-actions"><Link href="/shop" className="button button--coral">{t.explore} <ArrowRight size={18} /></Link><a href="#how-it-works" className="button button--ghost"><CirclePlay size={17} /> {t.howItWorks}</a></div><div className="hero-proof"><div className="proof-avatars"><span>R</span><span>M</span><span>A</span></div><p><strong>Uma biblioteca que acompanha você.</strong><br />Acesso digital, simples e sem prazo.</p></div></div><div className="hero-visual"><div className="hero-note hero-note--top">Uma conversa que começa cedo <ArrowDownRight size={17} /></div><div className="hero-cover-stack"><div className="hero-card hero-card--back"><span>DQ / 001</span><strong>ensinando<br />a orar</strong></div><div className="hero-card hero-card--front hero-card--photo"><img src={featured.heroImage} alt="Criança em oração em um quarto iluminado" width="250" height="350" loading="eager" fetchPriority="high" decoding="async" /><div className="hero-card__overlay" /><div className="hero-card__top"><span>DQ / 001</span><span>e-book</span></div><div><small>GUIA PRÁTICO PARA PAIS</small><h2>Ensinando<br /><em>a criança</em><br />a orar</h2></div><div className="hero-card__bottom"><span>DigitalQuintino</span><span>2026</span></div></div></div><div className="hero-note hero-note--bottom"><span className="note-dot" /> fé que cabe na rotina</div></div></div></section>
     <div className="container"><BenefitsStrip locale={locale} /></div>
