@@ -19,6 +19,13 @@ export const appRouter = router({
     }),
   }),
 
+  catalog: router({
+    publicList: publicProcedure.query(async () => {
+      const rows = await listAdminProducts();
+      return rows.map((row) => ({ id: row.id, data: JSON.parse(row.data) as Record<string, unknown> }));
+    }),
+  }),
+
   admin: router({
     catalog: router({
       list: adminProcedure.query(async () => {
