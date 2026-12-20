@@ -1,7 +1,9 @@
 import { COOKIE_NAME } from "@shared/const";
 import { getSessionCookieOptions } from "./_core/cookies";
 import { systemRouter } from "./_core/systemRouter";
-import { publicProcedure, router } from "./_core/trpc";
+import { adminProcedure, publicProcedure, router } from "./_core/trpc";
+import { z } from "zod";
+import { listAdminProducts, saveAdminProduct, deleteAdminProduct } from "./db";
 
 export const appRouter = router({
     // if you need to use socket.io, read and register route in server/_core/index.ts, all api should start with '/api/' so that the gateway can route correctly
@@ -14,6 +16,28 @@ export const appRouter = router({
       return {
         success: true,
       } as const;
+    }),
+  }),
+
+  admin: router({
+    catalog: router({
+      list: adminProcedure.query(async () => {
+        const rows = await listAdminProducts();
+        return rows.map((row) => ({ id: row.id, data: JSON.parse(row.data) as Record<string, unknown>, updatedAt: row.updatedAt }));
+      }),
+      save: adminProcedure.input(z.object({
+        id: z.string().min(1).max(120),
+        data: z.object({
+          title: z.string().min(1).max(180),
+          category: z.string().min(1).max(100),
+          price: z.string().min(1).max(40),
+          description: z.string().max(3000),
+          image: z.string().max(2000).optional().or(z.literal("")),
+          hotmart: z.string().max(2000).optional().or(z.literal("")),
+          kiwify: z.string().max(2000).optional().or(z.literal("")),
+        }),
+      })).mutation(async ({ input }) => saveAdminProduct(input.id, JSON.stringify(input.data))),
+      remove: adminProcedure.input(z.object({ id: z.string().min(1).max(120) })).mutation(async ({ input }) => deleteAdminProduct(input.id)),
     }),
   }),
 
