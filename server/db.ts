@@ -1,8 +1,34 @@
-import { eq, desc } from "drizzle-orm";
 import { drizzle } from "drizzle-orm/mysql2";
 import mysql from "mysql2/promise";
-import { InsertUser, users, adminProducts } from "../drizzle/schema";
-import { ENV } from './_core/env';
+import type { InsertUser, User } from "../drizzle/schema";
+import { ENV } from "./_core/env";
+
+function getSupabaseCredentials() {
+  const url = process.env.SUPABASE_URL?.replace(/\/$/, "");
+  const key = process.env.SUPABASE_SECRET_KEY || process.env.SUPABASE_SERVICE_ROLE_KEY;
+  if (!url || !key) throw new Error("Supabase server credentials are missing. Configure SUPABASE_URL and SUPABASE_SECRET_KEY in the server environment.");
+  return { url, key };
+}
+
+async function supabaseRequest<T = unknown>(path: string, init: RequestInit): Promise<T> {
+  const { url, key } = getSupabaseCredentials();
+  const response = await fetch(`${url}${path}`, {
+    ...init,
+    headers: {
+      apikey: key,
+      Authorization: `Bearer ${key}`,
+      "Content-Type": "application/json",
+      ...(init.headers ?? {}),
+    },
+  });
+  if (!response.ok) {
+    const detail = await response.text().catch(() => "");
+    throw new Error(`Supabase request failed (${response.status}): ${detail.slice(0, 400)}`);
+  }
+  if (response.status === 204) return undefined as T;
+  const text = await response.text();
+  return (text ? JSON.parse(text) : undefined) as T;
+}
 
 // The managed database closes a connection after about 340 seconds without
 // traffic, and TCP keep-alive does not prevent it. Keep this pool when changing
@@ -64,96 +90,71 @@ export async function getDb() {
 }
 
 export async function upsertUser(user: InsertUser): Promise<void> {
-  if (!user.openId) {
-    throw new Error("User openId is required for upsert");
-  }
-
-  const db = await getDb();
-  if (!db) {
-    throw new Error("Database is not available");
-  }
-
-  try {
-    const values: InsertUser = {
-      openId: user.openId,
-    };
-    const updateSet: Record<string, unknown> = {};
-
-    const textFields = ["name", "email", "loginMethod"] as const;
-    type TextField = (typeof textFields)[number];
-
-    const assignNullable = (field: TextField) => {
-      const value = user[field];
-      if (value === undefined) return;
-      const normalized = value ?? null;
-      values[field] = normalized;
-      updateSet[field] = normalized;
-    };
-
-    textFields.forEach(assignNullable);
-
-    if (user.lastSignedIn !== undefined) {
-      values.lastSignedIn = user.lastSignedIn;
-      updateSet.lastSignedIn = user.lastSignedIn;
-    }
-    if (user.role !== undefined) {
-      values.role = user.role;
-      updateSet.role = user.role;
-    } else if (user.openId === ENV.ownerOpenId) {
-      values.role = 'admin';
-      updateSet.role = 'admin';
-    }
-
-    if (!values.lastSignedIn) {
-      values.lastSignedIn = new Date();
-    }
-
-    if (Object.keys(updateSet).length === 0) {
-      updateSet.lastSignedIn = new Date();
-    }
-
-    await db.insert(users).values(values).onDuplicateKeyUpdate({
-      set: updateSet,
-    });
-  } catch (error) {
-    console.error("[Database] Failed to upsert user:", error);
-    throw error;
-  }
+  if (!user.openId) throw new Error("User openId is required for upsert");
+  const now = new Date().toISOString();
+  const payload: Record<string, unknown> = {
+    open_id: user.openId,
+    updated_at: now,
+    last_signed_in: (user.lastSignedIn ?? new Date()).toISOString(),
+  };
+  if (user.name !== undefined) payload.name = user.name;
+  if (user.email !== undefined) payload.email = user.email;
+  if (user.loginMethod !== undefined) payload.login_method = user.loginMethod;
+  if (user.role !== undefined) payload.role = user.role;
+  else if (user.openId === ENV.ownerOpenId && ENV.ownerOpenId) payload.role = "admin";
+  await supabaseRequest("/rest/v1/users?on_conflict=open_id", {
+    method: "POST",
+    headers: { Prefer: "resolution=merge-duplicates,return=minimal" },
+    body: JSON.stringify(payload),
+  });
 }
 
 export async function getUserByOpenId(openId: string) {
-  const db = await getDb();
-  if (!db) {
-    console.warn("[Database] Cannot get user: database not available");
-    return undefined;
-  }
-
-  const result = await db.select().from(users).where(eq(users.openId, openId)).limit(1);
-
-  return result.length > 0 ? result[0] : undefined;
+  const rows = await supabaseRequest<Array<Record<string, unknown>>>(
+    `/rest/v1/users?select=*&open_id=eq.${encodeURIComponent(openId)}&limit=1`,
+    { method: "GET" },
+  );
+  const row = rows[0];
+  if (!row) return undefined;
+  return {
+    id: Number(row.id),
+    openId: String(row.open_id),
+    name: row.name == null ? null : String(row.name),
+    email: row.email == null ? null : String(row.email),
+    loginMethod: row.login_method == null ? null : String(row.login_method),
+    role: row.role === "admin" ? "admin" : "user",
+    createdAt: new Date(String(row.created_at)),
+    updatedAt: new Date(String(row.updated_at)),
+    lastSignedIn: new Date(String(row.last_signed_in)),
+  } as User;
 }
 
 // TODO: add feature queries here as your schema grows.
 
 
 export async function listAdminProducts() {
-  const db = await getDb();
-  if (!db) throw new Error("Database is not available");
-  return db.select().from(adminProducts).where(eq(adminProducts.isDeleted, false)).orderBy(desc(adminProducts.updatedAt));
+  const rows = await supabaseRequest<Array<{ id: string; data: Record<string, unknown>; updated_at: string }>>(
+    "/rest/v1/catalog_products?select=id,data,updated_at&is_deleted=eq.false&order=updated_at.desc",
+    { method: "GET" },
+  );
+  return rows.map((row) => ({ id: row.id, data: JSON.stringify(row.data), updatedAt: new Date(row.updated_at) }));
 }
 
 export async function saveAdminProduct(id: string, data: string) {
-  const db = await getDb();
-  if (!db) throw new Error("Database is not available");
-  await db.insert(adminProducts).values({ id, data, isDeleted: false }).onDuplicateKeyUpdate({
-    set: { data, isDeleted: false, updatedAt: new Date() },
+  const parsed = JSON.parse(data) as Record<string, unknown>;
+  await supabaseRequest("/rest/v1/catalog_products?on_conflict=id", {
+    method: "POST",
+    headers: { Prefer: "resolution=merge-duplicates,return=minimal" },
+    body: JSON.stringify({ id, data: parsed, is_deleted: false, updated_at: new Date().toISOString() }),
   });
   return { success: true };
 }
 
 export async function deleteAdminProduct(id: string) {
-  const db = await getDb();
-  if (!db) throw new Error("Database is not available");
-  await db.update(adminProducts).set({ isDeleted: true, updatedAt: new Date() }).where(eq(adminProducts.id, id));
+  await supabaseRequest(`/rest/v1/catalog_products?id=eq.${encodeURIComponent(id)}`, {
+    method: "PATCH",
+    headers: { Prefer: "return=minimal" },
+    body: JSON.stringify({ is_deleted: true, updated_at: new Date().toISOString() }),
+  });
   return { success: true };
 }
