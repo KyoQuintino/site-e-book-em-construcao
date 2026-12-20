@@ -2,9 +2,11 @@ import { ArrowRight, BookOpen, Sparkles } from "lucide-react";
 import { Link } from "wouter";
 import { ProductCard } from "@/components/site/ProductCard";
 import { useLocale } from "@/contexts/LocaleContext";
-import { products, copy } from "@/data/catalog";
+import { copy } from "@/data/catalog";
+import { useCatalogProducts } from "@/hooks/useCatalogProducts";
 
 export default function Vitrine() {
+  const { products } = useCatalogProducts();
   const { locale } = useLocale();
   const t = copy[locale];
   return <section className="vitrine-page">
