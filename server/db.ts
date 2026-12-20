@@ -1,5 +1,3 @@
-import { ENV } from "./_core/env";
-
 function getSupabaseCredentials() {
   const url = process.env.SUPABASE_URL?.replace(/\/$/, "");
   const key = process.env.SUPABASE_SECRET_KEY || process.env.SUPABASE_SERVICE_ROLE_KEY;
