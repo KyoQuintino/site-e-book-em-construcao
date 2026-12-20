@@ -24,11 +24,6 @@ function mergeProduct(base: Product | undefined, saved: SavedProduct): Product {
   const image = data.image?.trim() || base?.image;
   const hotmart = data.hotmart?.trim() ?? base?.checkout.hotmart ?? "";
   const kiwify = data.kiwify?.trim() ?? base?.checkout.kiwify ?? "";
-  const translations = base?.translations ?? {
-    pt: { title, description, category },
-    en: { title, description, category },
-    es: { title, description, category },
-  };
   return {
     ...(base ?? {
       id: saved.id, eyebrow: "Novo no catálogo", promise: "Uma nova leitura para sua biblioteca.",
