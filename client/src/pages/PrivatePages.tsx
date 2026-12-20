@@ -1,5 +1,5 @@
 import { ArrowRight, BookOpen, Clock3, Download, LockKeyhole, MoreHorizontal, Settings2, Sparkles, Plus, Save, Trash2, X } from "lucide-react";
-import { useState } from "react";
+import { useState, type FormEvent } from "react";
 import { trpc } from "@/lib/trpc";
 import { Link } from "wouter";
 import { useLocale } from "@/contexts/LocaleContext";
@@ -67,7 +67,7 @@ export function AdminPage() {
   ];
 
   const editProduct = (product: AdminProductForm) => { setForm(product); setEditing(true); };
-  const saveProduct = (event: React.FormEvent<HTMLFormElement>) => {
+  const saveProduct = (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault();
     const id = form.id || `produto-${Date.now()}`;
     saveMutation.mutate({
