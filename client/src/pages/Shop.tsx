@@ -2,10 +2,12 @@ import { ArrowLeft, ArrowRight, Check, Search, X } from "lucide-react";
 import { Link, useLocation } from "wouter";
 import { useMemo, useState } from "react";
 import { useLocale } from "@/contexts/LocaleContext";
-import { copy, products } from "@/data/catalog";
+import { copy } from "@/data/catalog";
+import { useCatalogProducts } from "@/hooks/useCatalogProducts";
 import { CoverArt, ProductCard } from "@/components/site/ProductCard";
 
 export default function Shop() {
+  const { products } = useCatalogProducts();
   const { locale } = useLocale(); const t = copy[locale]; const [location, setLocation] = useLocation();
   const query = new URLSearchParams(location.split("?")[1] || ""); const selectedId = query.get("product");
   const [search, setSearch] = useState("");
