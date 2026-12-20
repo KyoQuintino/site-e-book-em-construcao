@@ -1,3 +1,8 @@
+import { drizzle } from "drizzle-orm/mysql2";
+import mysql from "mysql2/promise";
+import type { InsertUser, User } from "../drizzle/schema";
+import { ENV } from "./_core/env";
+
 function getSupabaseCredentials() {
   const url = process.env.SUPABASE_URL?.replace(/\/$/, "");
   const key = process.env.SUPABASE_SECRET_KEY || process.env.SUPABASE_SERVICE_ROLE_KEY;
@@ -24,12 +29,6 @@ async function supabaseRequest<T = unknown>(path: string, init: RequestInit): Pr
   const text = await response.text();
   return (text ? JSON.parse(text) : undefined) as T;
 }
-
-import { eq, desc } from "drizzle-orm";
-import { drizzle } from "drizzle-orm/mysql2";
-import mysql from "mysql2/promise";
-import { InsertUser, users, adminProducts } from "../drizzle/schema";
-import { ENV } from './_core/env';
 
 // The managed database closes a connection after about 340 seconds without
 // traffic, and TCP keep-alive does not prevent it. Keep this pool when changing
