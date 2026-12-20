@@ -1,7 +1,7 @@
-import { eq } from "drizzle-orm";
+import { eq, desc } from "drizzle-orm";
 import { drizzle } from "drizzle-orm/mysql2";
 import mysql from "mysql2/promise";
-import { InsertUser, users } from "../drizzle/schema";
+import { InsertUser, users, adminProducts } from "../drizzle/schema";
 import { ENV } from './_core/env';
 
 // The managed database closes a connection after about 340 seconds without
@@ -134,3 +134,26 @@ export async function getUserByOpenId(openId: string) {
 }
 
 // TODO: add feature queries here as your schema grows.
+
+
+export async function listAdminProducts() {
+  const db = await getDb();
+  if (!db) throw new Error("Database is not available");
+  return db.select().from(adminProducts).where(eq(adminProducts.isDeleted, false)).orderBy(desc(adminProducts.updatedAt));
+}
+
+export async function saveAdminProduct(id: string, data: string) {
+  const db = await getDb();
+  if (!db) throw new Error("Database is not available");
+  await db.insert(adminProducts).values({ id, data, isDeleted: false }).onDuplicateKeyUpdate({
+    set: { data, isDeleted: false, updatedAt: new Date() },
+  });
+  return { success: true };
+}
+
+export async function deleteAdminProduct(id: string) {
+  const db = await getDb();
+  if (!db) throw new Error("Database is not available");
+  await db.update(adminProducts).set({ isDeleted: true, updatedAt: new Date() }).where(eq(adminProducts.id, id));
+  return { success: true };
+}
