@@ -697,3 +697,14 @@ h1 em, h2 em { font-style: normal; color: var(--coral); }
 .quintino-chat__form button:disabled { opacity: .45; cursor: not-allowed; }
 .quintino-chat__disclaimer { padding: 0 12px 10px; background: var(--paper); color: var(--muted); font-size: 9px; text-align: center; }
 @media (max-width: 520px) { .quintino-chat-launcher { right: 14px; bottom: 14px; min-height: 52px; } .quintino-chat { right: 14px; bottom: 77px; height: min(560px, calc(100dvh - 100px)); } }
+
+
+/* Admin catalog editor */
+.admin-editor .admin-field { display: grid; gap: 6px; color: var(--ink, #172033); font-size: 13px; font-weight: 650; }
+.admin-editor .admin-field input,
+.admin-editor .admin-field textarea { width: 100%; min-width: 0; border: 1px solid #d7dce4; border-radius: 9px; background: #fff; color: #172033; padding: 11px 12px; font: inherit; font-weight: 400; }
+.admin-editor .admin-field input:focus,
+.admin-editor .admin-field textarea:focus { outline: 2px solid rgba(32, 54, 82, .18); border-color: #203652; }
+.admin-form-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.admin-error { color: #a32626; background: #fff1f1; border: 1px solid #f1caca; border-radius: 9px; padding: 10px 12px; font-size: 13px; }
+@media (max-width: 640px) { .admin-form-grid { grid-template-columns: 1fr; } }
