@@ -11,6 +11,7 @@ export function CoverArt({ product, large = false }: { product: Product; large?:
 export function ProductCard({ product, locale }: { product: Product; locale: Locale }) {
   const t = copy[locale];
   const localized = product.translations[locale];
+  const checkoutUrl = product.checkout.hotmart || product.checkout.kiwify;
   return <article className="product-card">
     <Link href={`/shop?product=${product.id}`} className="product-card__cover-link" aria-label={`${t.details}: ${localized.title}`}><CoverArt product={product} /></Link>
     <div className="product-card__body">
@@ -19,7 +20,7 @@ export function ProductCard({ product, locale }: { product: Product; locale: Loc
       <p>{localized.description}</p>
       <ul className="product-card__benefits" aria-label={`Benefícios de ${localized.title}`}>{product.benefits.slice(0, 2).map((benefit) => <li key={benefit}><Check size={13} aria-hidden="true" /> {benefit}</li>)}</ul>
       <div className="product-card__meta"><strong>{product.price}</strong><span>{product.access}</span></div>
-      <div className="product-card__actions"><Link className="card-action" href={`/shop?product=${product.id}`}>{t.details} <ArrowUpRight size={16} aria-hidden="true" /></Link>{product.checkout.hotmart ? <a className="card-buy" href={product.checkout.hotmart} target="_blank" rel="noreferrer">{t.buyNow} <ArrowUpRight size={15} aria-hidden="true" /></a> : <span className="card-buy" aria-disabled="true">Compra em breve</span>}</div>
+      <div className="product-card__actions"><Link className="card-action" href={`/shop?product=${product.id}`}>{t.details} <ArrowUpRight size={16} aria-hidden="true" /></Link>{checkoutUrl ? <a className="card-buy" href={checkoutUrl} target="_blank" rel="noreferrer">{t.buyNow} <ArrowUpRight size={15} aria-hidden="true" /></a> : <span className="card-buy" aria-disabled="true">Compra em breve</span>}</div>
     </div>
   </article>;
 }
@@ -27,9 +28,10 @@ export function ProductCard({ product, locale }: { product: Product; locale: Loc
 export function ProductOffer({ product, locale }: { product: Product; locale: Locale }) {
   const t = copy[locale];
   const localized = product.translations[locale];
+  const checkoutUrl = product.checkout.hotmart || product.checkout.kiwify;
   return <section className="offer-panel">
     <div className="offer-panel__visual"><div className="offer-sticker">{t.featured}</div><CoverArt product={product} large /></div>
-    <div className="offer-panel__content"><span className="eyebrow">{product.eyebrow}</span><h2>{localized.title}</h2><p className="offer-promise">{product.promise}</p><p className="offer-desc">{localized.description}</p><div className="offer-stats"><span><b>{product.pages}</b><small>{locale === "pt" ? "conteúdo" : locale === "en" ? "of content" : "de contenido"}</small></span><span><b>{product.access}</b><small>{locale === "pt" ? "sem espera" : locale === "en" ? "no waiting" : "sin espera"}</small></span><span><b>{product.bonus}</b><small>{locale === "pt" ? "incluído" : locale === "en" ? "included" : "incluido"}</small></span></div><div className="offer-buy"><div>{product.compareAt && <span className="old-price">{product.compareAt}</span>}<strong>{product.price}</strong></div><a className="button button--coral" href={product.checkout.hotmart} target="_blank" rel="noreferrer">{t.buyNow} <ArrowUpRight size={17} aria-hidden="true" /></a></div><span className="checkout-note"><LockKeyhole size={14} aria-hidden="true" /> Checkout seguro via Hotmart ou Kiwify · links editáveis</span></div>
+    <div className="offer-panel__content"><span className="eyebrow">{product.eyebrow}</span><h2>{localized.title}</h2><p className="offer-promise">{product.promise}</p><p className="offer-desc">{localized.description}</p><div className="offer-stats"><span><b>{product.pages}</b><small>{locale === "pt" ? "conteúdo" : locale === "en" ? "of content" : "de contenido"}</small></span><span><b>{product.access}</b><small>{locale === "pt" ? "sem espera" : locale === "en" ? "no waiting" : "sin espera"}</small></span><span><b>{product.bonus}</b><small>{locale === "pt" ? "incluído" : locale === "en" ? "included" : "incluido"}</small></span></div><div className="offer-buy"><div>{product.compareAt && <span className="old-price">{product.compareAt}</span>}<strong>{product.price}</strong></div>{checkoutUrl ? <a className="button button--coral" href={checkoutUrl} target="_blank" rel="noreferrer">{t.buyNow} <ArrowUpRight size={17} aria-hidden="true" /></a> : <span className="button button--coral" aria-disabled="true">Compra em breve</span>}</div><span className="checkout-note"><LockKeyhole size={14} aria-hidden="true" /> Checkout seguro via Hotmart ou Kiwify · links editáveis</span></div>
   </section>;
 }
 
