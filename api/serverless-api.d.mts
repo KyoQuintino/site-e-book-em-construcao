@@ -1,3 +1,3 @@
-import type { RequestHandler } from "express";
+import type { Express } from "express";
 
-export declare function createApiApp(): RequestHandler;
+export declare function createApiApp(): Express;
