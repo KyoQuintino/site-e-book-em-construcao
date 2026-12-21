@@ -11,10 +11,10 @@ export function createApiApp() {
   app.use(express.json({ limit: "50mb" }));
   app.use(express.urlencoded({ limit: "50mb", extended: true }));
 
-  app.get("/api/health", (_req, res) => res.json({ status: "ok" }));
+  app.get("/api/health", (_req: any, res: any) => res.json({ status: "ok" }));
 
   const assistantRequests = new Map<string, { count: number; resetAt: number }>();
-  app.post("/api/assistant/chat", async (req, res) => {
+  app.post("/api/assistant/chat", async (req: any, res: any) => {
     const apiKey = process.env.OPENAI_API_KEY;
     if (!apiKey) return res.status(503).json({ error: "O assistente está em configuração. Tente novamente em breve." });
     const ip = String(req.headers["x-forwarded-for"] || req.socket.remoteAddress || "unknown").split(",")[0].trim();
@@ -47,7 +47,7 @@ export function createApiApp() {
     }
   });
 
-  app.get("/api/platform/config.js", (_req, res) => {
+  app.get("/api/platform/config.js", (_req: any, res: any) => {
     res.set("Cache-Control", "no-store").type("application/javascript").send(publicPlatformScript());
   });
 
