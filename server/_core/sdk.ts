@@ -257,6 +257,33 @@ class SDKServer {
   }
 
   async authenticateRequest(req: any): Promise<AuthenticatedUser> {
+    // Supabase Auth access tokens are validated by the Auth server; never trust
+    // user IDs or roles supplied by the browser.
+    const authorization = req.headers.authorization;
+    if (typeof authorization === "string" && authorization.startsWith("Bearer ")) {
+      const accessToken = authorization.slice(7).trim();
+      const supabaseUrl = process.env.SUPABASE_URL?.replace(/\\/$/, "");
+      const supabaseKey = process.env.SUPABASE_SECRET_KEY || process.env.SUPABASE_SERVICE_ROLE_KEY;
+      if (!supabaseUrl || !supabaseKey || !accessToken) throw ForbiddenError("Supabase authentication is not configured");
+      const response = await fetch(`${supabaseUrl}/auth/v1/user`, {
+        headers: { apikey: supabaseKey, Authorization: `Bearer ${accessToken}` },
+      });
+      if (!response.ok) throw ForbiddenError("Supabase session is invalid or expired");
+      const authUser = await response.json() as { id?: string; email?: string; user_metadata?: Record<string, unknown> };
+      if (!authUser.id) throw ForbiddenError("Supabase user identity is missing");
+      const metadata = authUser.user_metadata ?? {};
+      const displayName = typeof metadata.full_name === "string" ? metadata.full_name : typeof metadata.name === "string" ? metadata.name : authUser.email ?? "Leitor";
+      await db.upsertUser({
+        openId: authUser.id,
+        name: displayName,
+        email: authUser.email ?? null,
+        loginMethod: "email",
+        lastSignedIn: new Date(),
+      });
+      const user = await db.getUserByOpenId(authUser.id);
+      if (!user) throw ForbiddenError("User profile could not be loaded");
+      return user;
+    }
     // 1. Prefer the session cookie (regular OAuth login).
     const cookies = this.parseCookies(req.headers.cookie);
     let sessionToken = cookies.get(COOKIE_NAME);
