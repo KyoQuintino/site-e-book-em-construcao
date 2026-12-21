@@ -263,7 +263,7 @@ class SDKServer {
     if (typeof authorization === "string" && authorization.startsWith("Bearer ")) {
       const accessToken = authorization.slice(7).trim();
       const supabaseUrl = process.env.SUPABASE_URL?.replace(/\\/$/, "");
-      const supabaseKey = process.env.SUPABASE_SECRET_KEY || process.env.SUPABASE_SERVICE_ROLE_KEY;
+      const supabaseKey = process.env.SUPABASE_PUBLISHABLE_KEY || process.env.SUPABASE_ANON_KEY;
       if (!supabaseUrl || !supabaseKey || !accessToken) throw ForbiddenError("Supabase authentication is not configured");
       const response = await fetch(`${supabaseUrl}/auth/v1/user`, {
         headers: { apikey: supabaseKey, Authorization: `Bearer ${accessToken}` },
