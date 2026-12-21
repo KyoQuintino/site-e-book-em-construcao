@@ -1,5 +1,4 @@
 import express from "express";
-import { registerOAuthRoutes } from "./oauth";
 import { publicPlatformScript } from "./publicConfig";
 import { appRouter } from "../routers";
 import { createContext } from "./context";
@@ -51,7 +50,6 @@ export function createApiApp() {
     res.set("Cache-Control", "no-store").type("application/javascript").send(publicPlatformScript());
   });
 
-  registerOAuthRoutes(app);
   app.use("/api/trpc", createExpressMiddleware({ router: appRouter, createContext }));
   return app;
 }
