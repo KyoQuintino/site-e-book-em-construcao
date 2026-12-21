@@ -1,4 +1,4 @@
-import { createApiApp } from "../../serverless-api.mjs";
+import { createApiApp } from "../serverless-api.mjs";
 
 const app = createApiApp();
 
