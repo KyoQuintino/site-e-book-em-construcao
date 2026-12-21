@@ -4,7 +4,7 @@ on:
   pull_request:
     branches: [main]
   push:
-    branches: [main, "feat/supabase-integration"]
+    branches: [main, "feat/supabase-integration", "fix/vercel-serverless-supabase"]
 
 permissions:
   contents: read
