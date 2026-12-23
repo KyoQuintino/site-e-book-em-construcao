@@ -1,8 +1,8 @@
 import { BarChart3, BookOpen, Boxes, ChevronRight, LogOut, Menu, Settings2, UserRound, X } from "lucide-react";
 import { Link, useLocation } from "wouter";
-import { useState, type FormEvent } from "react";
+import { useEffect, useState, type FormEvent } from "react";
 import { useAuth } from "@/_core/hooks/useAuth";
-import { signInWithPassword, signUpWithPassword } from "@/lib/supabaseAuth";
+import { consumePasswordRecoveryLink, requestPasswordReset, signInWithPassword, signUpWithPassword, updatePassword } from "@/lib/supabaseAuth";
 import { trpc } from "@/lib/trpc";
 
 const navItems = [
@@ -10,20 +10,43 @@ const navItems = [
   { href: "/library", label: "Minha biblioteca", icon: BookOpen },
 ];
 
+type AuthMode = "login" | "signup" | "reset" | "recovery";
+
 function LoginPanel({ onAuthenticated }: { onAuthenticated: () => Promise<unknown> }) {
-  const [mode, setMode] = useState<"login" | "signup">("login");
+  const [mode, setMode] = useState<AuthMode>("login");
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
+  const [confirmPassword, setConfirmPassword] = useState("");
   const [busy, setBusy] = useState(false);
   const [message, setMessage] = useState("");
   const [error, setError] = useState("");
+
+  useEffect(() => {
+    if (consumePasswordRecoveryLink()) {
+      setMode("recovery");
+      setMessage("Link validado. Escolha uma nova senha para sua conta.");
+    } else if (new URLSearchParams(window.location.search).get("recovery") === "1") {
+      setError("O link não foi encontrado ou já expirou. Solicite uma nova recuperação de senha.");
+      setMode("reset");
+    }
+  }, []);
 
   const submit = async (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault();
     setBusy(true); setError(""); setMessage("");
     try {
-      if (mode === "signup") {
+      if (mode === "reset") {
+        await requestPasswordReset(email.trim());
+        setMessage("Se existir uma conta para esse e-mail, enviaremos um link de recuperação. Verifique também a pasta de spam.");
+      } else if (mode === "recovery") {
+        if (password.length < 8) throw new Error("A nova senha precisa ter pelo menos 8 caracteres.");
+        if (password !== confirmPassword) throw new Error("As senhas não coincidem.");
+        await updatePassword(password);
+        setPassword(""); setConfirmPassword("");
+        setMessage("Senha atualizada com sucesso. Estamos validando seu acesso...");
+        await onAuthenticated();
+      } else if (mode === "signup") {
         const result = await signUpWithPassword(email.trim(), password, name.trim());
         if (result.access_token) {
           setMessage("Cadastro concluído. Sua conta já está conectada.");
@@ -37,24 +60,30 @@ function LoginPanel({ onAuthenticated }: { onAuthenticated: () => Promise<unknow
         await onAuthenticated();
       }
     } catch (e) {
-      setError(e instanceof Error ? e.message : "Não foi possível concluir o acesso.");
+      setError(e instanceof Error ? e.message : "Não foi possível concluir a solicitação.");
     } finally { setBusy(false); }
   };
+
+  const heading = mode === "signup" ? "Crie sua conta DigitalQuintino." : mode === "reset" ? "Recupere sua senha." : mode === "recovery" ? "Crie uma nova senha." : "Entre na sua conta.";
+  const submitLabel = mode === "signup" ? "Criar conta" : mode === "reset" ? "Enviar link de recuperação" : mode === "recovery" ? "Salvar nova senha" : "Entrar com e-mail";
 
   return <div className="auth-wall"><div className="auth-wall__card">
     <span className="auth-wall__icon"><UserRound size={22} /></span>
     <span className="eyebrow">Área protegida</span>
-    <h1>{mode === "login" ? "Entre na sua conta." : "Crie sua conta DigitalQuintino."}</h1>
-    <p>Acesse sua biblioteca e acompanhe suas leituras com segurança.</p>
+    <h1>{heading}</h1>
+    <p>{mode === "reset" ? "Informe seu e-mail e enviaremos um link seguro para redefinir sua senha." : mode === "recovery" ? "Escolha uma senha nova com pelo menos 8 caracteres." : "Acesse sua biblioteca e acompanhe suas leituras com segurança."}</p>
     <form onSubmit={submit} style={{ display: "grid", gap: 12, textAlign: "left", marginTop: 20 }}>
       {mode === "signup" && <label className="admin-field">Nome<input autoComplete="name" required value={name} onChange={e => setName(e.target.value)} /></label>}
-      <label className="admin-field">E-mail<input type="email" autoComplete="email" required value={email} onChange={e => setEmail(e.target.value)} /></label>
-      <label className="admin-field">Senha<input type="password" autoComplete={mode === "login" ? "current-password" : "new-password"} minLength={8} required value={password} onChange={e => setPassword(e.target.value)} /></label>
+      {(mode === "login" || mode === "signup" || mode === "reset") && <label className="admin-field">E-mail<input type="email" autoComplete="email" required value={email} onChange={e => setEmail(e.target.value)} /></label>}
+      {(mode === "login" || mode === "signup" || mode === "recovery") && <label className="admin-field">{mode === "recovery" ? "Nova senha" : "Senha"}<input type="password" autoComplete={mode === "login" ? "current-password" : "new-password"} minLength={8} required value={password} onChange={e => setPassword(e.target.value)} /></label>}
+      {mode === "recovery" && <label className="admin-field">Confirmar nova senha<input type="password" autoComplete="new-password" minLength={8} required value={confirmPassword} onChange={e => setConfirmPassword(e.target.value)} /></label>}
       {error && <p role="alert" className="admin-error">{error}</p>}
       {message && <p role="status">{message}</p>}
-      <button className="button button--navy" type="submit" disabled={busy}>{busy ? "Aguarde..." : mode === "login" ? "Entrar com e-mail" : "Criar conta"} <ChevronRight size={17} /></button>
+      <button className="button button--navy" type="submit" disabled={busy}>{busy ? "Aguarde..." : submitLabel} <ChevronRight size={17} /></button>
     </form>
-    <button type="button" className="text-link" style={{ marginTop: 16 }} onClick={() => { setMode(mode === "login" ? "signup" : "login"); setError(""); setMessage(""); }}>{mode === "login" ? "Ainda não tem conta? Cadastre-se" : "Já tem uma conta? Entrar"}</button>
+    {mode === "login" && <button type="button" className="text-link" style={{ marginTop: 16 }} onClick={() => { setMode("reset"); setError(""); setMessage(""); }}>{ "Esqueci minha senha" }</button>}
+    {(mode === "login" || mode === "signup") && <button type="button" className="text-link" style={{ marginTop: 16 }} onClick={() => { setMode(mode === "login" ? "signup" : "login"); setError(""); setMessage(""); }}>{mode === "login" ? "Ainda não tem conta? Cadastre-se" : "Já tem uma conta? Entrar"}</button>}
+    {(mode === "reset" || mode === "recovery") && <button type="button" className="text-link" style={{ marginTop: 16 }} onClick={() => { setMode("login"); setError(""); setMessage(""); }}>{ "Voltar para entrar" }</button>}
     <Link href="/" className="back-link">Voltar para a loja</Link>
   </div></div>;
 }
